@@ -121,8 +121,16 @@ if __name__ == "__main__":
                 round(result["distance"], 4)
             )
             print(
-                "Reranker score:",
+                "Raw reranker score:",
                 round(result["reranker_score"], 4)
+            )
+            print(
+                "Adjusted reranker score:",
+                round(result["adjusted_score"], 4)
+            )
+            print(
+                "Detected qualification:",
+                result.get("passage_qualification")
             )
             print("Text:")
             print(result["text"][:600])
