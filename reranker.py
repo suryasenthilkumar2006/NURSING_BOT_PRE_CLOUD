@@ -61,8 +61,34 @@ class PassageReranker:
         return None
 
     @staticmethod
-    def get_passage_qualification(text):
-        """Read the qualification field, not incidental mentions."""
+    def get_passage_qualification(text, metadata=None):
+        """Read the qualification field, metadata, and document scope."""
+        # 1. Check structured metadata
+        if metadata:
+            src = str(metadata.get("source_file", "")).lower()
+            if "msc" in src or "m.sc" in src:
+                return "M.Sc Nursing"
+            if "post_basic" in src or "post-basic" in src or "pb_bsc" in src:
+                return "Post Basic B.Sc Nursing"
+            if "bsc" in src or "b.sc" in src:
+                return "B.Sc Nursing"
+            if "dgnm" in src or "gnm" in src:
+                return "GNM"
+            if "anm" in src:
+                return "ANM"
+
+        # 2. Check Document header in text
+        doc_match = re.search(r"(?im)^\s*Document\s*:\s*(.+?)\s*$", text)
+        if doc_match:
+            doc_str = doc_match.group(1).lower()
+            if "post basic" in doc_str:
+                return "Post Basic B.Sc Nursing"
+            if "m.sc" in doc_str or "msc" in doc_str or "master of science" in doc_str:
+                return "M.Sc Nursing"
+            if "b.sc" in doc_str or "bsc" in doc_str or "bachelor of science" in doc_str:
+                return "B.Sc Nursing"
+            if "dgnm" in doc_str or "general nursing and midwifery" in doc_str:
+                return "GNM"
 
         match = re.search(
             r"(?im)^\s*Qualification\s*:\s*(.+?)\s*$",
@@ -133,25 +159,28 @@ class PassageReranker:
             raw_score = float(score)
             adjusted_score = raw_score
 
+            metadata = passage.get("metadata") or {}
             passage_qualification = self.get_passage_qualification(
-                passage["text"]
+                passage["text"], metadata=metadata
             )
 
-            # Prefer records for the explicitly requested qualification.
-            if target and passage_qualification:
-                if passage_qualification == target:
-                    adjusted_score += 2.0
-                else:
-                    adjusted_score -= 1.0
+            course_meta = str(metadata.get("course") or metadata.get("qualification_title") or metadata.get("qualification_code") or "").lower()
+            
+            if target:
+                target_lower = target.lower()
+                if target_lower in course_meta or (passage_qualification and passage_qualification == target):
+                    adjusted_score += 0.25
+                elif passage_qualification is not None and passage_qualification != target:
+                    # Cross-course contamination penalty (e.g. M.Sc passage on a B.Sc query)
+                    adjusted_score -= 0.35
 
-            # Prefer career records for career questions.
-            metadata = passage.get("metadata") or {}
+            # Subtle domain alignment for career queries
             record_type = str(
                 metadata.get("record_type", "")
             ).lower()
 
-            if career_question and record_type == "career":
-                adjusted_score += 0.25
+            if career_question and record_type in ["career", "jobs", "qualification_pathway", "clinical_specialization"]:
+                adjusted_score += 0.10
 
             result["reranker_score"] = raw_score
             result["adjusted_score"] = adjusted_score

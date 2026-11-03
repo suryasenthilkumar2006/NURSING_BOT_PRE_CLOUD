@@ -1,3 +1,4 @@
+import sys
 from pathlib import Path
 
 import chromadb
@@ -8,19 +9,21 @@ from data_loader import load_all_records
 
 
 # Configuration
-PROJECT_DIR = Path(__file__).parent
+PROJECT_DIR = Path(__file__).resolve().parent
 CHROMA_DIR = PROJECT_DIR / "chroma_db"
 
 COLLECTION_NAME = "tnnmc_knowledge_base"
+TEST_COLLECTION_NAME = "tnnmc_knowledge_base_test"
 
 EMBEDDING_MODEL_NAME = (
     "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
 )
 
 
-def build_vector_store():
-    """Create embeddings and save them in ChromaDB."""
+def build_vector_store(collection_name: str = COLLECTION_NAME):
+    """Create embeddings and save them in ChromaDB collection."""
 
+    print(f"Target ChromaDB Collection: {collection_name}")
     print("Loading source records...")
     records = load_all_records()
 
@@ -37,20 +40,21 @@ def build_vector_store():
         path=str(CHROMA_DIR)
     )
 
-    # Rebuild the collection when this script is intentionally rerun.
+    # Rebuild only the specified collection when this script is run.
     try:
-        client.delete_collection(COLLECTION_NAME)
+        client.delete_collection(collection_name)
+        print(f"Deleted previous version of '{collection_name}'")
     except Exception:
         pass
 
     collection = client.create_collection(
-        name=COLLECTION_NAME,
+        name=collection_name,
         metadata={"hnsw:space": "cosine"}
     )
 
-    print("\nCreating embeddings and storing chunks...")
+    print(f"\nCreating embeddings and storing chunks in '{collection_name}'...")
 
-    batch_size = 32
+    batch_size = 64
 
     for start in range(0, len(chunks), batch_size):
         batch = chunks[start:start + batch_size]
@@ -81,13 +85,13 @@ def build_vector_store():
         )
 
         completed = min(start + batch_size, len(chunks))
-        print(f"Stored {completed}/{len(chunks)} chunks")
+        print(f"Stored {completed}/{len(chunks)} chunks", flush=True)
 
     print("\n" + "=" * 50)
     print("VECTOR DATABASE CREATED SUCCESSFULLY")
     print("=" * 50)
 
-    print(f"Collection: {COLLECTION_NAME}")
+    print(f"Collection: {collection_name}")
     print(f"Stored chunks: {collection.count()}")
     print(f"Database directory: {CHROMA_DIR}")
 
@@ -95,4 +99,5 @@ def build_vector_store():
 
 
 if __name__ == "__main__":
-    build_vector_store()
+    target = TEST_COLLECTION_NAME if "--test" in sys.argv else COLLECTION_NAME
+    build_vector_store(collection_name=target)
