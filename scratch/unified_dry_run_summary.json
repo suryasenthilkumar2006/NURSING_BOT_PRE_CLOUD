@@ -1,0 +1,181 @@
+{
+  "records_discovered": 1773,
+  "records_accepted": 1773,
+  "records_skipped": 0,
+  "chunks_generated": 2937,
+  "duplicate_ids": 0,
+  "null_texts": 0,
+  "missing_sources": 0,
+  "missing_jurisdictions": 0,
+  "file_stats": [
+    {
+      "file": "BSC_NURSING_R1_VACANCY.json",
+      "category": "Indian Admissions",
+      "discovered": 6,
+      "accepted": 6,
+      "skipped": 0
+    },
+    {
+      "file": "BSC_NURSING_R2_VACANCY.json",
+      "category": "Indian Admissions",
+      "discovered": 179,
+      "accepted": 179,
+      "skipped": 0
+    },
+    {
+      "file": "BSC_NURSING_COLLEGE_ALLOTMENT.json",
+      "category": "Indian Admissions",
+      "discovered": 390,
+      "accepted": 390,
+      "skipped": 0
+    },
+    {
+      "file": "counselling_schedule.json",
+      "category": "Indian Admissions",
+      "discovered": 3,
+      "accepted": 3,
+      "skipped": 0
+    },
+    {
+      "file": "BSc_Nursing_Tamil_Nadu_2026-27_RAG_Knowledge_Base.json",
+      "category": "Indian Admissions",
+      "discovered": 190,
+      "accepted": 190,
+      "skipped": 0
+    },
+    {
+      "file": "BSc_Nursing_Regulation_2023_24_RAG_Knowledge_Base.json",
+      "category": "Indian Admissions",
+      "discovered": 73,
+      "accepted": 73,
+      "skipped": 0
+    },
+    {
+      "file": "tnnmc_registrations_faqs.json",
+      "category": "Indian Regulations & Licensing",
+      "discovered": 16,
+      "accepted": 16,
+      "skipped": 0
+    },
+    {
+      "file": "TN_DGNM_2026_27_RAG_Knowledge_Base.json",
+      "category": "Indian Admissions",
+      "discovered": 128,
+      "accepted": 128,
+      "skipped": 0
+    },
+    {
+      "file": "Post_Basic_BSc_Nursing_Tamil_Nadu_RAG_Knowledge_Base.json",
+      "category": "Indian Admissions",
+      "discovered": 163,
+      "accepted": 163,
+      "skipped": 0
+    },
+    {
+      "file": "TN_MSc_Nursing_2026_27_RAG_Knowledge_Base.json",
+      "category": "Indian Admissions",
+      "discovered": 183,
+      "accepted": 183,
+      "skipped": 0
+    },
+    {
+      "file": "TN_Post_Basic_Diploma_Nursing_2026_27_RAG_Knowledge_Base.json",
+      "category": "Indian Admissions",
+      "discovered": 106,
+      "accepted": 106,
+      "skipped": 0
+    },
+    {
+      "file": "NP_Critical_Care_RAG_Knowledge_Base.json",
+      "category": "Indian Admissions",
+      "discovered": 168,
+      "accepted": 168,
+      "skipped": 0
+    },
+    {
+      "file": "TNNMC_NOC_Foreign_Verification_Circular_RAG_Knowledge_Base.json",
+      "category": "Indian Regulations & Licensing",
+      "discovered": 5,
+      "accepted": 5,
+      "skipped": 0
+    },
+    {
+      "file": "india_nursing_jobs.json",
+      "category": "Indian Careers",
+      "discovered": 10,
+      "accepted": 10,
+      "skipped": 0
+    },
+    {
+      "file": "india_career_pathways.json",
+      "category": "Indian Careers",
+      "discovered": 52,
+      "accepted": 52,
+      "skipped": 0
+    },
+    {
+      "file": "india_higher_education.json",
+      "category": "Indian Careers",
+      "discovered": 80,
+      "accepted": 80,
+      "skipped": 0
+    },
+    {
+      "file": "international_nursing_jobs.json",
+      "category": "International",
+      "discovered": 4,
+      "accepted": 4,
+      "skipped": 0
+    },
+    {
+      "file": "international_career_certifications.json",
+      "category": "International",
+      "discovered": 14,
+      "accepted": 14,
+      "skipped": 0
+    },
+    {
+      "file": "international_higher_education.json",
+      "category": "International",
+      "discovered": 3,
+      "accepted": 3,
+      "skipped": 0
+    }
+  ],
+  "jurisdiction_distribution": {
+    "India": 2813,
+    "Tamil Nadu": 20,
+    "International": 60,
+    "India (TN example: Sri Ramachandra)": 3,
+    "Other State (Uttar Pradesh)": 14,
+    "Kerala": 2,
+    "Other State (Odisha)": 8,
+    "Other State (Delhi)": 4,
+    "Other State (West Bengal)": 2,
+    "Location not stated": 2,
+    "India (Jharkhand / Odisha institutes)": 3,
+    "United Kingdom": 3,
+    "Australia": 3
+  },
+  "sources_distribution": {
+    "BSC_NURSING_R1_VACANCY.json": 6,
+    "BSC_NURSING_R2_VACANCY.json": 351,
+    "BSC_NURSING_COLLEGE_ALLOTMENT.json": 458,
+    "counselling_schedule.json": 11,
+    "BSc_Nursing_Tamil_Nadu_2026-27_RAG_Knowledge_Base.json": 192,
+    "BSc_Nursing_Regulation_2023_24_RAG_Knowledge_Base.json": 74,
+    "tnnmc_registrations_faqs.json": 43,
+    "TN_DGNM_2026_27_RAG_Knowledge_Base.json": 160,
+    "Post_Basic_BSc_Nursing_Tamil_Nadu_RAG_Knowledge_Base.json": 171,
+    "TN_MSc_Nursing_2026_27_RAG_Knowledge_Base.json": 762,
+    "TN_Post_Basic_Diploma_Nursing_2026_27_RAG_Knowledge_Base.json": 131,
+    "NP_Critical_Care_RAG_Knowledge_Base.json": 173,
+    "TNNMC_NOC_Foreign_Verification_Circular_RAG_Knowledge_Base.json": 7,
+    "india_nursing_jobs.json": 41,
+    "india_career_pathways.json": 156,
+    "india_higher_education.json": 139,
+    "international_nursing_jobs.json": 17,
+    "international_career_certifications.json": 37,
+    "international_higher_education.json": 8
+  }
+}

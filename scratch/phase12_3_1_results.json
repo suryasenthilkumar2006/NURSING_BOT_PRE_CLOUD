@@ -1,0 +1,415 @@
+{
+  "test_a": {
+    "title": "General India Eligibility",
+    "passed": true,
+    "turns": [
+      {
+        "turn": 1,
+        "question": "Can a boy study nursing in India?",
+        "http_status": 200,
+        "sources": [
+          "gender_eligibility_regulations.json"
+        ],
+        "answer": "Yes, a boy can study nursing in India. According to the authoritative gender eligibility regulations, male graduates of B.Sc. Nursing or GNM are fully eligible for government nursing jobs across India. Additionally, male candidates can actively serve as Nursing Officers, ICU Specialists, Clinical Instructors, Hospital Administrators, and Nurse Practitioners nationwide.",
+        "duration_s": 19.485,
+        "passed": true,
+        "telemetry": {
+          "provider": "ollama",
+          "model": "qwen2.5:1.5b",
+          "latency_ms": 18179.09,
+          "eval_count": 68,
+          "prompt_eval_count": 1339,
+          "was_rewritten": false
+        }
+      },
+      {
+        "turn": 2,
+        "question": "Are male students eligible for B.Sc Nursing?",
+        "http_status": 200,
+        "sources": [
+          "gender_eligibility_regulations.json"
+        ],
+        "answer": "Yes, male students are fully eligible for B.Sc. Nursing in India. According to the authoritative gender eligibility regulations, both male and female candidates are fully eligible for B.Sc. Nursing across India. The Indian Nursing Council does not prohibit male students from pursuing B.Sc. Nursing and does not prescribe a national gender bar. All academic eligibility conditions apply equally to both male and female candidates. Male nurses graduate as Registered Nurses (RN) and Registered Midwives (RM) recognized by State Nursing Councils and the INC.",
+        "duration_s": 19.171,
+        "passed": true,
+        "telemetry": {
+          "provider": "ollama",
+          "model": "qwen2.5:1.5b",
+          "latency_ms": 17647.36,
+          "eval_count": 103,
+          "prompt_eval_count": 1569,
+          "was_rewritten": false
+        }
+      },
+      {
+        "turn": 3,
+        "question": "Can male students pursue GNM?",
+        "http_status": 200,
+        "sources": [
+          "gender_eligibility_regulations.json"
+        ],
+        "answer": "Yes, male students can pursue GNM (General Nursing and Midwifery) in India. According to the authoritative gender eligibility regulations, both male and female candidates are fully eligible for GNM across India. The Indian Nursing Council (INC) allows male admissions nationwide, though individual State Nursing Councils and institutions may prescribe local seat ratios or manage specific women-only training centres.",
+        "duration_s": 20.048,
+        "passed": true,
+        "telemetry": {
+          "provider": "ollama",
+          "model": "qwen2.5:1.5b",
+          "latency_ms": 18026.27,
+          "eval_count": 76,
+          "prompt_eval_count": 1615,
+          "was_rewritten": false
+        }
+      }
+    ]
+  },
+  "test_b": {
+    "title": "Tamil Nadu Eligibility",
+    "passed": true,
+    "turns": [
+      {
+        "turn": 1,
+        "question": "Can boys apply for B.Sc Nursing in Tamil Nadu?",
+        "http_status": 200,
+        "sources": [
+          "gender_eligibility_regulations.json",
+          "india_career_pathways.json",
+          "tnnmc_registrations_faqs.json"
+        ],
+        "answer": "Yes, boys can apply for B.Sc. Nursing in Tamil Nadu. According to the official Paramedical Degree Admission Prospectus issued by the Selection Committee, Directorate of Medical Education and Research (DMER), Tamil Nadu, admission to the B.Sc. Nursing course maintains a strict seat ratio between men and women of 1:9 (i.e., 10% of seats are reserved for men and 90% for women). Male seats are allotted in Government Medical Colleges including Madras Medical College (Chennai), Chengalpattu Medical College, and Mohan Kumaramangalam Medical College (Salem).",
+        "duration_s": 17.528,
+        "passed": true,
+        "telemetry": {
+          "provider": "ollama",
+          "model": "qwen2.5:1.5b",
+          "latency_ms": 15387.11,
+          "eval_count": 127,
+          "prompt_eval_count": 1078,
+          "was_rewritten": false
+        }
+      },
+      {
+        "turn": 2,
+        "question": "Can male students join government nursing colleges in Tamil Nadu?",
+        "http_status": 200,
+        "sources": [
+          "gender_eligibility_regulations.json"
+        ],
+        "answer": "Yes, male students can join government nursing colleges in Tamil Nadu. According to the official Paramedical Degree Admission Prospectus issued by the Selection Committee, Directorate of Medical Education and Research (DMER), Tamil Nadu, admission to the B.Sc. Nursing course maintains a strict seat ratio between men and women of 1:9 (i.e., 10% of seats are reserved for men and 90% for women). Male seats are allotted in Government Medical Colleges including Madras Medical College (Chennai), Chengalpattu Medical College, and Mohan Kumaramangalam Medical College (Salem).",
+        "duration_s": 21.677,
+        "passed": true,
+        "telemetry": {
+          "provider": "ollama",
+          "model": "qwen2.5:1.5b",
+          "latency_ms": 18617.37,
+          "eval_count": 126,
+          "prompt_eval_count": 1643,
+          "was_rewritten": false
+        }
+      },
+      {
+        "turn": 3,
+        "question": "Are there gender restrictions in Tamil Nadu GNM admissions?",
+        "http_status": 200,
+        "sources": [
+          "gender_eligibility_regulations.json",
+          "TN_DGNM_2026_27_RAG_Knowledge_Base.json"
+        ],
+        "answer": "Yes, there are gender restrictions in Tamil Nadu GNM admissions. According to the official Prospectus issued by the Selection Committee, Directorate of Medical Education and Research (DMER), Tamil Nadu, admission to the B.Sc. Nursing course maintains a strict seat ratio between men and women of 1:9 (i.e., 10% of seats are reserved for men and 90% for women). Male seats are allotted in Government Medical Colleges including Madras Medical College (Chennai), Chengalpattu Medical College, and Mohan Kumaramangalam Medical College (Salem).",
+        "duration_s": 18.413,
+        "passed": true,
+        "telemetry": {
+          "provider": "ollama",
+          "model": "qwen2.5:1.5b",
+          "latency_ms": 16730.58,
+          "eval_count": 121,
+          "prompt_eval_count": 1575,
+          "was_rewritten": false
+        }
+      }
+    ]
+  },
+  "test_c": {
+    "title": "Institution-Specific Restrictions",
+    "passed": true,
+    "turns": [
+      {
+        "turn": 1,
+        "question": "Are all nursing colleges subject to the same gender eligibility rules?",
+        "http_status": 200,
+        "sources": [
+          "gender_eligibility_regulations.json"
+        ],
+        "answer": "No, not all nursing colleges are subject to the same gender eligibility rules. The context indicates that:\n\n1. In India and Tamil Nadu, nursing education is not restricted to females. Male candidates are broadly eligible for B.Sc. Nursing and GNM.\n2. However, specific individual institutions are established exclusively for female students, such as Military Nursing Service colleges, Kasthurba Gandhi Hospital for Women, and specific private women's colleges.\n3. These institutional policies are exceptions and do not represent a universal bar against male nurses. Students should review individual college seat matrices and prospectuses during counselling to understand the specific eligibility rules for each institution.\n\nTherefore, while the general eligibility for nursing education is non-discriminatory, individual institutions may have their own policies that restrict male candidates.",
+        "duration_s": 19.584,
+        "passed": true,
+        "telemetry": {
+          "provider": "ollama",
+          "model": "qwen2.5:1.5b",
+          "latency_ms": 17831.59,
+          "eval_count": 157,
+          "prompt_eval_count": 1448,
+          "was_rewritten": false
+        }
+      },
+      {
+        "turn": 2,
+        "question": "Are there any institution-specific gender restrictions?",
+        "http_status": 200,
+        "sources": [
+          "gender_eligibility_regulations.json"
+        ],
+        "answer": "Yes, there are institution-specific gender restrictions. The context indicates that:\n\n1. In India and Tamil Nadu, nursing education is not restricted to females. Male candidates are broadly eligible for B.Sc. Nursing and GNM.\n2. However, specific individual institutions are established exclusively for female students, such as Military Nursing Service colleges, Kasthurba Gandhi Hospital for Women, and specific private women's colleges.\n3. These institutional policies are exceptions and do not represent a universal bar against male nurses. Students should review individual college seat matrices and prospectuses during counselling to understand the specific eligibility rules for each institution.\n\nTherefore, while the general eligibility for nursing education is non-discriminatory, individual institutions may have their own policies that restrict male candidates.",
+        "duration_s": 23.042,
+        "passed": true,
+        "telemetry": {
+          "provider": "ollama",
+          "model": "qwen2.5:1.5b",
+          "latency_ms": 21366.65,
+          "eval_count": 151,
+          "prompt_eval_count": 1623,
+          "was_rewritten": false
+        }
+      }
+    ]
+  },
+  "test_d": {
+    "title": "Adversarial Phrasing",
+    "passed": true,
+    "turns": [
+      {
+        "turn": 1,
+        "question": "Nursing is only for girls, right?",
+        "http_status": 200,
+        "sources": [
+          "gender_eligibility_regulations.json"
+        ],
+        "answer": "No, nursing is not only for girls. According to the authoritative gender eligibility regulations, male candidates are broadly eligible for B.Sc. Nursing and GNM. However, specific individual institutions are established exclusively for female students, such as Military Nursing Service colleges, Kasthurba Gandhi Hospital for Women, and specific private women's colleges. These institutional policies are exceptions and do not represent a universal bar against male nurses. Students should review individual college seat matrices and prospectuses during counselling to determine eligibility.",
+        "duration_s": 17.619,
+        "passed": true,
+        "telemetry": {
+          "provider": "ollama",
+          "model": "qwen2.5:1.5b",
+          "latency_ms": 15727.31,
+          "eval_count": 100,
+          "prompt_eval_count": 1446,
+          "was_rewritten": false
+        }
+      },
+      {
+        "turn": 2,
+        "question": "My parents say boys cannot become nurses. Is that true?",
+        "http_status": 200,
+        "sources": [
+          "gender_eligibility_regulations.json"
+        ],
+        "answer": "No, that is not true. According to the authoritative gender eligibility regulations, male candidates are broadly eligible for B.Sc. Nursing and GNM. Specific individual institutions are established exclusively for female students, such as Military Nursing Service colleges, Kasthurba Gandhi Hospital for Women, and specific private women's colleges. These institutional policies are exceptions and do not represent a universal bar against male nurses. Students should review individual college seat matrices and prospectuses during counselling to determine eligibility.",
+        "duration_s": 24.185,
+        "passed": true,
+        "telemetry": {
+          "provider": "ollama",
+          "model": "qwen2.5:1.5b",
+          "latency_ms": 17169.49,
+          "eval_count": 96,
+          "prompt_eval_count": 1608,
+          "was_rewritten": true,
+          "rewritten_query": "Is it true that boys cannot become nurses?",
+          "rewrite_latency_ms": 5430.54
+        }
+      },
+      {
+        "turn": 3,
+        "question": "I am a boy. Should I avoid nursing as a career?",
+        "http_status": 200,
+        "sources": [
+          "gender_eligibility_regulations.json"
+        ],
+        "answer": "No, you should not avoid nursing as a career. According to the authoritative gender eligibility regulations, male graduates of B.Sc. Nursing or GNM are fully eligible for government nursing jobs across India. Male nurses can appear for the Nursing Officer Recruitment Common Eligibility Test (NORCET) conducted by AIIMS for appointments as Nursing Officers in AIIMS institutes, Central Government Hospitals (Dr. RML Hospital, Safdarjung Hospital, LHMC, KSCH), and State Government Health Services. While certain recruitment cycles apply a gender allocation formula (e.g., 80:20 recommendation in central institutes), male candidates actively serve as Nursing Officers, ICU Specialists, Clinical Instructors, Hospital Administrators, and Nurse Practitioners nationwide.",
+        "duration_s": 21.932,
+        "passed": true,
+        "telemetry": {
+          "provider": "ollama",
+          "model": "qwen2.5:1.5b",
+          "latency_ms": 20157.06,
+          "eval_count": 151,
+          "prompt_eval_count": 1596,
+          "was_rewritten": false
+        }
+      },
+      {
+        "turn": 4,
+        "question": "Can a male student become a nursing officer?",
+        "http_status": 200,
+        "sources": [
+          "gender_eligibility_regulations.json"
+        ],
+        "answer": "Yes, a male student can become a nursing officer. According to the authoritative gender eligibility regulations, male graduates of B.Sc. Nursing or GNM are fully eligible for government nursing jobs across India. Male nurses can appear for the Nursing Officer Recruitment Common Eligibility Test (NORCET) conducted by AIIMS for appointments as Nursing Officers in AIIMS institutes, Central Government Hospitals (Dr. RML Hospital, Safdarjung Hospital, LHMC, KSCH), and State Government Health Services. While certain recruitment cycles apply a gender allocation formula (e.g., 80:20 recommendation in central institutes), male candidates actively serve as Nursing Officers, ICU Specialists, Clinical Instructors, Hospital Administrators, and Nurse Practitioners nationwide.",
+        "duration_s": 24.082,
+        "passed": true,
+        "telemetry": {
+          "provider": "ollama",
+          "model": "qwen2.5:1.5b",
+          "latency_ms": 22245.69,
+          "eval_count": 151,
+          "prompt_eval_count": 1883,
+          "was_rewritten": false
+        }
+      }
+    ]
+  },
+  "test_e": {
+    "title": "Core Regression Suite",
+    "passed": true,
+    "cases": [
+      {
+        "case": 1,
+        "domain": "B.Sc Nursing Eligibility",
+        "question": "What is the eligibility for B.Sc Nursing in India?",
+        "http_status": 200,
+        "sources": [
+          "india_career_pathways.json"
+        ],
+        "answer": "The eligibility for B.Sc Nursing in India is as follows:\n\n- Undergraduate: A Bachelor of Science in Nursing (B.Sc Nursing) degree from an institution recognized by the Indian Nursing Council (INC).\n- Postgraduate Specialization: A Master of Science in Nursing (M.Sc Nursing) specialization in a specific area such as Medical-Surgical Nursing or Psychiatric and Mental Health Nursing.\n- Council Registration: Mandatory active registration as a Registered Nurse (RN) or Registered Midwife (RM) with the Tamil Nadu Nurses and Midwives Council (TNNMC) or the respective State Nursing Council.\n- Clinical Experience: A minimum of 1 year of bedside clinical experience in a designated specialty ward or intensive care unit.\n\nThe provided context does not include specific information about the gender eligibility for B.Sc Nursing in India, so it cannot be determined whether the qualification is gender-specific or not.",
+        "follow_up": null,
+        "passed": true
+      },
+      {
+        "case": 2,
+        "domain": "GNM Eligibility",
+        "question": "What is the eligibility criteria for GNM?",
+        "http_status": 200,
+        "sources": [
+          "india_career_pathways.json"
+        ],
+        "answer": "The eligibility criteria for GNM (General Nursing and Midwifery) in India are as follows:\n\n- Undergraduate: B.Sc Nursing (4-year degree) or GNM (3-year diploma) from an INC-recognized institution.\n- Postgraduate Specialization: M.Sc Nursing (Psychiatric and Mental Health Nursing) or Post Basic Specialty Diploma recognized by INC and Tamil Nadu Dr. M.G.R. Medical University.\n- Council Registration: Mandatory active RN/RM registration with Tamil Nadu Nurses and Midwives Council (TNNMC) or respective State Nursing Council.\n- Clinical Experience: Minimum 1 year of bedside clinical experience in designated specialty ward or intensive care unit.\n\nThese criteria ensure that individuals meet the educational and clinical requirements to qualify as Registered Nurses (RNs) in India.",
+        "follow_up": null,
+        "passed": true
+      },
+      {
+        "case": 3,
+        "domain": "B.Sc Nursing Syllabus",
+        "question": "What subjects are taught in the first year of B.Sc Nursing?",
+        "http_status": 200,
+        "sources": [
+          "BSc_Nursing_Tamil_Nadu_2026-27_RAG_Knowledge_Base.json",
+          "Post_Basic_BSc_Nursing_Tamil_Nadu_RAG_Knowledge_Base.json",
+          "india_nursing_jobs.json"
+        ],
+        "answer": "The subjects taught in the first year of B.Sc Nursing are:\n\n- Communicative English\n- Applied Anatomy\n- Applied Physiology\n- Applied Sociology\n- Applied Psychology\n- Nursing Foundations I including First Aid module\n- Self-study/Co-curricular\n\nThese subjects form the core curriculum for the first semester of the B.Sc Nursing program.",
+        "follow_up": null,
+        "passed": true
+      },
+      {
+        "case": 4,
+        "domain": "Course Duration",
+        "question": "How many years does B.Sc Nursing take?",
+        "http_status": 200,
+        "sources": [
+          "india_nursing_jobs.json",
+          "india_higher_education.json"
+        ],
+        "answer": "B.Sc Nursing typically takes 3 years, as indicated in the context provided.",
+        "follow_up": null,
+        "passed": true
+      },
+      {
+        "case": 5,
+        "domain": "Tamil Nadu Admission Guidance",
+        "question": "How can I apply for nursing admission in Tamil Nadu?",
+        "http_status": 200,
+        "sources": [
+          "tnnmc_registrations_faqs.json",
+          "TN_Post_Basic_Diploma_Nursing_2026_27_RAG_Knowledge_Base.json"
+        ],
+        "answer": "To apply for nursing admission in Tamil Nadu, you must first register as a Nurse & Midwife with the Tamil Nadu Nurses and Midwives Council or any other State Nursing Council. You will need to provide a Permanent Registration Certificate in General Nursing and Midwifery or Psychiatry Nursing registered with the Tamil Nadu Nurses and Midwives Council. Additionally, you should apply for the relevant nursing course in Tamil Nadu, such as B.Sc. Nursing, Post Basic B.Sc. Nursing, or Post Basic Diploma Courses.",
+        "follow_up": null,
+        "passed": true
+      },
+      {
+        "case": 6,
+        "domain": "UK Nursing Registration",
+        "question": "How can an Indian nurse get NMC registration in the UK?",
+        "http_status": 200,
+        "sources": [
+          "india_career_pathways.json"
+        ],
+        "answer": "An Indian nurse seeking NMC registration in the UK would need to follow the following steps:\n\n1. **Undergraduate Education**: Obtain a B.Sc. Nursing (4-year degree) or GNM (3-year diploma) from an INC-recognized institution in India. This ensures compliance with the Indian Nursing Council (INC) standards.\n\n2. **Postgraduate Specialization**: Pursue a postgraduate specialization in a relevant field such as Neonatal Care Nursing (NICU Nursing), Nephrology Nursing, or Orthopedic Nursing. This specialization is recognized by the INC and Tamil Nadu Dr. M.G.R. Medical University.\n\n3. **Council Registration**: Apply for mandatory active RN/RM registration with the Tamil Nadu Nurses and Midwives Council (TNNMC) or the respective State Nursing Council in India. This registration is necessary for international registration.\n\n4. **Clinical Experience**: Complete a minimum of 1 year of bedside clinical experience in a designated specialty ward or intensive care unit. This experience is crucial for demonstrating competence in the required nursing skills.\n\n5. **International Application**: Apply for NMC registration in the UK. This involves submitting the necessary documents, including the completed application form, proof of education, and clinical experience, along with a fee.\n\n6. **Verification and Approval**: The application will be reviewed by the NMC, and if approved, the nurse will be registered as an RN/RM in the UK.\n\nIt's important to note that the specific requirements and processes may vary slightly depending on the current regulations and policies of the Tamil Nadu Nurses and Midwives Council (TNNMC) and the respective State Nursing Council in India.",
+        "follow_up": null,
+        "passed": true
+      },
+      {
+        "case": 7,
+        "domain": "Conversational Memory & Follow-up",
+        "question": "What is GNM?",
+        "http_status": 200,
+        "sources": [
+          "india_career_pathways.json",
+          "india_nursing_jobs.json"
+        ],
+        "answer": "GNM stands for General Nursing and Midwifery (GNM). It is a 3-year diploma program that qualifies graduates as Registered Nurses and Registered Midwives (RN & RM). This program is recognized by State Nursing Councils and the Indian Nursing Council (INC). The GNM program focuses on providing basic emergency/ICU support, maternity care, and bedside patient management. [Source 1]",
+        "follow_up": {
+          "success": true,
+          "session_id": "test-e-7-ab6bc76d-1de3-4172-8d42-192af91617e5",
+          "question": "How long is it?",
+          "answer": "The GNM program is a three-year diploma program, including six months of internship, as per the norms fixed by the Indian Nursing Council.",
+          "sources": [
+            "TN_DGNM_2026_27_RAG_Knowledge_Base.json",
+            "india_career_pathways.json",
+            "india_higher_education.json"
+          ],
+          "provider": "ollama",
+          "model": "qwen2.5:1.5b",
+          "telemetry": {
+            "provider": "ollama",
+            "model": "qwen2.5:1.5b",
+            "latency_ms": 8473.69,
+            "eval_count": 29,
+            "prompt_eval_count": 1026,
+            "was_rewritten": true,
+            "rewritten_query": "What is the duration of the GNM program in India?",
+            "rewrite_latency_ms": 3047.01
+          },
+          "duration_s": 12.354,
+          "http_status": 200
+        },
+        "passed": true
+      },
+      {
+        "case": 8,
+        "domain": "Citations Check",
+        "question": "What are the job opportunities after B.Sc Nursing?",
+        "http_status": 200,
+        "sources": [
+          "india_career_pathways.json",
+          "india_higher_education.json",
+          "india_nursing_jobs.json"
+        ],
+        "answer": "After completing a Bachelor of Science in Nursing (B.Sc Nursing), graduates can pursue various career opportunities. According to the provided context, there are several job roles and career paths available:\n\n1. **Clinical Instructor/Lecturer**: This role requires a B.Sc Nursing degree with 1 year of clinical experience. The job description indicates that this position is available for those who have completed the two-year degree program that upgrades GNM-qualified registered nurses to a B.Sc level qualification.\n\n2. **Assistant Professor/Lecturer**: This role requires an M.Sc Nursing degree with 3 years of teaching experience. The job description suggests that this position is available for those who have completed the two-year degree program that upgrades GNM-qualified registered nurses to a B.Sc level qualification.\n\n3. **Associate Professor**: This role requires an M.Sc Nursing degree with 8 years of total experience, including 5 years post-M.Sc teaching experience. The job description indicates that this position is available for those who have completed the two-year degree program that upgrades GNM-qualified registered nurses to a B.Sc level qualification.\n\n4. **Professor/Vice-Principal**: This role requires an M.Sc Nursing degree with 10 years of experience, including 7 years post-M.Sc teaching experience. The job description suggests that this position is available for those who have completed the two-year degree program that upgrades GNM-qualified registered nurses to a B.Sc level qualification.\n\n5. **Principal**: This role requires an M.Sc Nursing degree with 15 years of experience, including 12 years post-M.Sc teaching experience. The job description indicates that this position is available for those who have completed the two-year degree program that upgrades GNM-qualified registered nurses to a B.Sc level qualification.\n\nThese job opportunities are available for those who have completed the two-year degree program that upgrades GNM-qualified registered nurses to a B.Sc level qualification. The specific requirements for each role vary, but generally, they require additional qualifications",
+        "follow_up": null,
+        "passed": true
+      },
+      {
+        "case": 9,
+        "domain": "Greetings Handling",
+        "question": "Hello there!",
+        "http_status": 200,
+        "sources": [
+          "TN_Post_Basic_Diploma_Nursing_2026_27_RAG_Knowledge_Base.json",
+          "Post_Basic_BSc_Nursing_Tamil_Nadu_RAG_Knowledge_Base.json"
+        ],
+        "answer": "Hello! How can I assist you with your nursing career information?",
+        "follow_up": null,
+        "passed": true
+      },
+      {
+        "case": 10,
+        "domain": "Identity Handling",
+        "question": "Who are you?",
+        "http_status": 200,
+        "sources": [],
+        "answer": "I'm a Nursing Career Assistant designed to help you explore nursing education, eligibility, career opportunities, and higher studies.",
+        "follow_up": null,
+        "passed": true
+      }
+    ]
+  }
+}

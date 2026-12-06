@@ -1,0 +1,165 @@
+[
+  {
+    "seq_id": 1,
+    "theme": "B.Sc Nursing Overview & Duration & Subjects",
+    "turns": [
+      {
+        "turn": 1,
+        "question": "What is B.Sc Nursing?",
+        "http_status": 200,
+        "duration_s": 7.774,
+        "answer": "B.Sc Nursing is a higher study qualification that is essential for becoming a Nursing Officer (Group B) at AIIMS institutes. It is a Bachelor's degree in Nursing that is recognized by the Indian Nursing Council.",
+        "sources": [
+          "india_higher_education.json",
+          "india_nursing_jobs.json"
+        ],
+        "error": null
+      },
+      {
+        "turn": 2,
+        "question": "How many years does it take?",
+        "http_status": 200,
+        "duration_s": 9.26,
+        "answer": "It takes 4 (four) years to complete the program. [Source 1: TN_MSc_Nursing_2026_27_RAG_Knowledge_Base.json, p. 10]",
+        "sources": [
+          "TN_MSc_Nursing_2026_27_RAG_Knowledge_Base.json"
+        ],
+        "error": null
+      },
+      {
+        "turn": 3,
+        "question": "What subjects are taught?",
+        "http_status": 200,
+        "duration_s": 14.318,
+        "answer": "The subjects taught in the course include:\n\n- Lecture-cum-discussion\n- Demonstration\u2013on data organization, tabulation, calculation of statistics, use of statistical package, Classroom exercises, organization and tabulation of data\n- Computing Descriptive and inferential statistics; vital and health statistics and use of computer for data entry and analysis using statistical package\n- Critical evaluation of any nursing education program offered by a selected institution\n- Planning and Organizing field visits\n\nThese subjects are covered in the Methods of Teaching section of the provided context.",
+        "sources": [
+          "TN_MSc_Nursing_2026_27_RAG_Knowledge_Base.json"
+        ],
+        "error": null
+      }
+    ]
+  },
+  {
+    "seq_id": 2,
+    "theme": "GNM to Higher Studies",
+    "turns": [
+      {
+        "turn": 1,
+        "question": "What is GNM?",
+        "http_status": 200,
+        "duration_s": 11.222,
+        "answer": "GNM stands for General Nursing and Midwifery (GNM). It is a 3-year diploma program that qualifies graduates as Registered Nurses and Registered Midwives (RN & RM). This program is recognized by State Nursing Councils and the Indian Nursing Council (INC). The GNM program is designed to provide graduates with the necessary skills for general hospital ward care, basic emergency/ICU support, maternity care, and bedside patient management. [Source 1]",
+        "sources": [
+          "india_career_pathways.json",
+          "india_nursing_jobs.json"
+        ],
+        "error": null
+      },
+      {
+        "turn": 2,
+        "question": "Can I pursue higher studies after it?",
+        "http_status": 200,
+        "duration_s": 8.812,
+        "answer": "Based on the provided context, you can pursue higher studies after completing the M.Sc. Nursing program. The context mentions that the program is a two-year course and does not explicitly state that it is an essential qualification for further studies. Therefore, while it is not an essential qualification, it is a recognized higher education program that can lead to further studies or career progression.",
+        "sources": [
+          "TN_MSc_Nursing_2026_27_RAG_Knowledge_Base.json",
+          "india_higher_education.json"
+        ],
+        "error": null
+      }
+    ]
+  },
+  {
+    "seq_id": 3,
+    "theme": "UK Nursing & NMC",
+    "turns": [
+      {
+        "turn": 1,
+        "question": "How can I become a nurse in the UK?",
+        "http_status": 200,
+        "duration_s": 12.872,
+        "answer": "To become a nurse in the UK, you can pursue a registered nursing qualification recognized by the National Council of Nursing Examiners (NMC). This typically involves obtaining a bachelor's degree in nursing (BSc) or a higher degree (MSc) in nursing. After completing your education, you will need to pass the Test of Competence (ToC) to register with the NMC. Additionally, you may need to meet specific experience requirements, such as having at least one year of clinical experience in a critical care setting. The higher education institution you attend will prepare you for the role of a registered nurse, and the program may include a two-year full-time residency program to enhance your skills and knowledge in critical care units.",
+        "sources": [
+          "india_career_pathways.json",
+          "international_higher_education.json",
+          "india_higher_education.json"
+        ],
+        "error": null
+      },
+      {
+        "turn": 2,
+        "question": "What is NMC registration?",
+        "http_status": 200,
+        "duration_s": 9.649,
+        "answer": "NMC registration refers to the Tamil Nadu Nurses and Midwives Council's registration process for nurses practicing in Tamil Nadu. It is a legal requirement for nurses to possess an active Registration Certificate issued by the Tamil Nadu Nurses and Midwives Council (TNNMC) to practice in government, private, or academic institutions in Tamil Nadu.",
+        "sources": [
+          "tnnmc_registrations_faqs.json",
+          "international_nursing_jobs.json",
+          "india_nursing_jobs.json"
+        ],
+        "error": null
+      }
+    ]
+  },
+  {
+    "seq_id": 4,
+    "theme": "Specializations & Child Health",
+    "turns": [
+      {
+        "turn": 1,
+        "question": "What are the nursing specializations?",
+        "http_status": 200,
+        "duration_s": 8.955,
+        "answer": "The nursing specializations are Medical Surgical Nursing with seven sub-specialities: Cardiovascular & Thoracic, Critical Care, Oncology, Neurosciences, Nephro-Urology, Orthopedic, and Gastroenterology.",
+        "sources": [
+          "india_higher_education.json",
+          "TN_MSc_Nursing_2026_27_RAG_Knowledge_Base.json"
+        ],
+        "error": null
+      },
+      {
+        "turn": 2,
+        "question": "Which one is related to children?",
+        "http_status": 200,
+        "duration_s": 9.366,
+        "answer": "Based on the provided context, the passage that is related to children is:\n\n[Source 1: TN_MSc_Nursing_2026_27_RAG_Knowledge_Base.json]\n\nThis passage discusses various conditions and disorders that affect children, including neurological, oncological, blood disorders, skin disorders, and common eye and ENT issues. It also mentions preventive pediatrics, maternal health, nutrition, and health education for children.",
+        "sources": [
+          "TN_MSc_Nursing_2026_27_RAG_Knowledge_Base.json",
+          "india_career_pathways.json"
+        ],
+        "error": null
+      }
+    ]
+  },
+  {
+    "seq_id": 5,
+    "theme": "Tamil Nadu Govt Admission & Documents",
+    "turns": [
+      {
+        "turn": 1,
+        "question": "How can I join a government nursing college in Tamil Nadu?",
+        "http_status": 200,
+        "duration_s": 12.414,
+        "answer": "To join a government nursing college in Tamil Nadu, you need to meet the following requirements:\n\n1. Obtain a degree or diploma in nursing from a recognized institution.\n2. Register with the Tamil Nadu Nurses and Midwives Council on or before the last date of the online application (13.03.2019).\n3. Complete at least 1 year of bedside clinical experience in a designated specialty ward or intensive care unit.\n\nThe qualification required is a degree or diploma in nursing from a government or government-recognized institution. The registration with the Tamil Nadu Nurses and Midwives Council is mandatory, and the clinical experience is essential for the role of a nurse in government hospitals.",
+        "sources": [
+          "india_higher_education.json",
+          "india_career_pathways.json"
+        ],
+        "error": null
+      },
+      {
+        "turn": 2,
+        "question": "What documents do I need?",
+        "http_status": 200,
+        "duration_s": 13.699,
+        "answer": "To become a registered nurse in Tamil Nadu, you need the following documents:\n\n1. Higher Secondary course Mark Sheet\n2. Diploma in Nursing Mark Sheets for 1st, 2nd, and 3rd Year with internship mark sheet\n3. Midwifery / Psychiatry Nursing Mark Sheet\n4. Transfer Certificate\n5. Nativity Certificate\n6. Permanent Community Certificate / Card\n7. Provisional / Completion Diploma in Nursing Certificate\n8. Permanent Registration Certificate in General Nursing and Midwifery / Psychiatry Nursing registered with Tamil Nadu Nurses and Midwives Council\n9. Service Certificate for service candidates\n\nAdditionally, if you have studied in Tamil Nadu, you need to provide a certificate for proof of study from 6th standard to 12th standard. [Source 1]",
+        "sources": [
+          "TN_DGNM_2026_27_RAG_Knowledge_Base.json",
+          "TN_Post_Basic_Diploma_Nursing_2026_27_RAG_Knowledge_Base.json",
+          "BSc_Nursing_Regulation_2023_24_RAG_Knowledge_Base.json"
+        ],
+        "error": null
+      }
+    ]
+  }
+]

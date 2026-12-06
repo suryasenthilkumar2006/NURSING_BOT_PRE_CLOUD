@@ -1,0 +1,123 @@
+{
+  "timestamp": "2026-11-05 19:14:20",
+  "standalone_tests": [
+    {
+      "id": "Q1",
+      "question": "How many years is B.Sc Nursing?",
+      "topic": "B.Sc Duration",
+      "answer": "B.Sc. Nursing is a four-year full-time programme with eight semesters. [Source 1]",
+      "sources": [
+        "BSc_Nursing_Regulation_2023_24_RAG_Knowledge_Base.json",
+        "india_nursing_jobs.json",
+        "india_higher_education.json"
+      ],
+      "latency_ms": 19358.99,
+      "status": "PASS"
+    },
+    {
+      "id": "Q2",
+      "question": "How many semesters are there in B.Sc Nursing?",
+      "topic": "B.Sc Semesters",
+      "answer": "There are eight semesters in B.Sc. Nursing.",
+      "sources": [
+        "BSc_Nursing_Tamil_Nadu_2026-27_RAG_Knowledge_Base.json",
+        "BSc_Nursing_Regulation_2023_24_RAG_Knowledge_Base.json"
+      ],
+      "latency_ms": 19591.75,
+      "status": "PASS"
+    },
+    {
+      "id": "Q3",
+      "question": "What is the eligibility for GNM nursing?",
+      "topic": "GNM Admission Criteria",
+      "answer": "The eligibility for the General Nursing and Midwifery (GNM) course in India is as follows:\n\n- **National Guidelines (India)**: Both male and female candidates are eligible under national guidelines. Male candidates who pass 10+2 with English and a minimum of 40% marks (Science, Arts, or Commerce) from a recognized board are eligible to apply.\n- **Tamil Nadu**: In Tamil Nadu, admission rules for the Diploma in General Nursing and Midwifery (DGNM) depend on the type of institution:\n  - **Government Medical College Nursing Schools**: DGNM training is strictly restricted to women candidates only (with Third Gender candidates identifying as female eligible with TNTGWB certificate).\n  - **Self-Financing private nursing schools and colleges offering government-quota seats**: DGNM admission is open to both men and women (co-educational).\n\nTherefore, male candidates can pursue GNM in recognized co-educational private nursing institutions in Tamil Nadu.",
+      "sources": [
+        "gender_eligibility_regulations.json",
+        "india_career_pathways.json"
+      ],
+      "latency_ms": 30598.39,
+      "status": "PASS"
+    },
+    {
+      "id": "Q4",
+      "question": "Can an Arts student apply for GNM in Tamil Nadu?",
+      "topic": "Arts Eligibility for GNM",
+      "answer": "No, an Arts student cannot apply for GNM in Tamil Nadu. According to the context, only Vocational Nursing and Foundation Science as a Vocational subject are eligible for the DGNM (Graduate Diploma in Nursing) program in Tamil Nadu. Arts is not listed as a qualifying subject for this program.",
+      "sources": [
+        "TN_DGNM_2026_27_RAG_Knowledge_Base.json"
+      ],
+      "latency_ms": 17962.31,
+      "status": "PASS"
+    },
+    {
+      "id": "Q5",
+      "question": "What are the career opportunities after B.Sc Nursing?",
+      "topic": "B.Sc Career Pathways",
+      "answer": "After completing a Bachelor of Science in Nursing (B.Sc Nursing), career opportunities typically include immediate entry-level positions such as Staff Nurse, Bedside Nurse, or Junior Nursing Officer. Additionally, there are higher education and clinical specialization pathways available, such as pursuing a Master of Science in Nursing (M.Sc Nursing). This advanced degree can lead to roles in research, particularly in clinical trials, or in academic and administrative positions within nursing education.",
+      "sources": [
+        "india_career_pathways.json",
+        "india_higher_education.json"
+      ],
+      "latency_ms": 16735.15,
+      "status": "PASS"
+    },
+    {
+      "id": "Q6",
+      "question": "What is Post Basic B.Sc Nursing?",
+      "topic": "Post Basic B.Sc Nature",
+      "answer": "Post Basic B.Sc. Nursing is a degree course in nursing that is not listed as essential for the M.Sc Nursing specialisation. It is a pathway for individuals who have completed a B.Sc. Nursing or GNM (Graduate Nurse-Midwife) diploma and have 2 years of experience in a hospital setting. The course is offered by the Indian Nursing Council (INC) and is designed for those seeking immediate entry-level employment as a Nursing Officer in government hospitals.",
+      "sources": [
+        "Post_Basic_BSc_Nursing_Tamil_Nadu_RAG_Knowledge_Base.json",
+        "india_higher_education.json"
+      ],
+      "latency_ms": 17738.11,
+      "status": "PASS"
+    },
+    {
+      "id": "Q7",
+      "question": "What are the eligibility requirements for M.Sc Nursing?",
+      "topic": "M.Sc Eligibility",
+      "answer": "The eligibility requirements for the Master of Science in Nursing (M.Sc Nursing) include:\n\n- A Master's degree in Nursing (M.Sc Nursing)\n- Specialization in any area\n- Registration as a Nurse (NV in INC table)\n- Experience: 3 years teaching experience\n- Additional requirements: Ph.D. (N) desirable\n\nThe qualification required is a Master's degree in Nursing (M.Sc Nursing), and the registration required is as a Nurse (NV in INC table). The experience requirement is 3 years teaching experience, and the additional requirement is a Ph.D. (N) desirable.",
+      "sources": [
+        "india_career_pathways.json",
+        "india_higher_education.json"
+      ],
+      "latency_ms": 20038.97,
+      "status": "PASS"
+    }
+  ],
+  "multiturn_tests": [
+    {
+      "turn": 1,
+      "question": "What is the eligibility for GNM nursing?",
+      "answer": "The eligibility for the General Nursing and Midwifery (GNM) course in India is as follows:\n\n- **National Guidelines (India)**: Both male and female candidates are eligible under national guidelines. Male candidates who pass 10+2 with English and a minimum of 40% marks (Science, Arts, or Commerce) from a recognized board are eligible to apply.\n- **Tamil Nadu**: In Tamil Nadu, admission rules for the Diploma in General Nursing and Midwifery (DGNM) depend on the type of institution:\n  - **Government Medical College Nursing Schools**: DGNM training is strictly restricted to women candidates only (with Third Gender candidates identifying as female eligible with TNTGWB certificate).\n  - **Self-Financing private nursing schools and colleges offering government-quota seats**: DGNM admission is open to both men and women (co-educational).\n\nTherefore, male candidates can pursue GNM in recognized co-educational private nursing institutions in Tamil Nadu.",
+      "sources": [
+        "gender_eligibility_regulations.json",
+        "india_career_pathways.json"
+      ],
+      "latency_ms": 30868.55
+    },
+    {
+      "turn": 2,
+      "question": "Can an Arts student apply for it in Tamil Nadu?",
+      "answer": "No, an Arts student cannot apply for the Diploma in General Nursing and Midwifery (DGNM) course in Tamil Nadu. According to the eligibility statement provided, the course is restricted to women candidates only in Government Medical College Nursing Schools, and co-educational in Self-Financing private nursing schools and colleges offering government-quota seats. Therefore, Arts students are not eligible to apply for this course.",
+      "sources": [
+        "gender_eligibility_regulations.json",
+        "tnnmc_registrations_faqs.json",
+        "india_career_pathways.json"
+      ],
+      "latency_ms": 31708.59
+    },
+    {
+      "turn": 3,
+      "question": "What can I study after completing GNM?",
+      "answer": "After completing the Diploma in General Nursing and Midwifery (GNM) in Tamil Nadu, you can pursue the following career options:\n\n1. **Staff Nurse / Registered Nurse**: You can start your nursing career as a Staff Nurse or Registered Nurse in various healthcare settings.\n2. **Specialized Clinical Nurse**: You can specialize in specific areas such as Emergency & Trauma Nurse, ICU / Critical Care Nurse, Maternity & Women's Health Nurse, Pediatric / Neonatal Nurse, or Community & Public Health Nurse.\n3. **Government Nursing Officer**: You can work as a Government Nursing Officer in government hospitals.\n4. **Nursing Educator / Tutor**: You can become a Nursing Educator or Tutor in nursing education.\n5. **Nursing Administration / Unit In-Charge**: You can take on administrative roles in nursing units.\n6. **Clinical Research Associate**: You can participate in clinical research studies.\n7. **Non-Clinical Healthcare Roles**: You can work in non-clinical healthcare roles such as Nursing Assistant or Home Health Care Nurse.\n\nIt is important to note that while you can pursue higher education and clinical specialization pathways after completing GNM, the eligibility for these programs is typically higher than for the initial diploma. For example, to specialize in a higher degree such as a Master of Science in Nursing (M.Sc. Nursing), you would need to complete a Bachelor of Science in Nursing (B.Sc. Nursing) or a Post Basic B.Sc. Nursing program.",
+      "sources": [
+        "TN_MSc_Nursing_2026_27_RAG_Knowledge_Base.json",
+        "india_career_pathways.json",
+        "tnnmc_registrations_faqs.json"
+      ],
+      "latency_ms": 37693.83
+    }
+  ]
+}

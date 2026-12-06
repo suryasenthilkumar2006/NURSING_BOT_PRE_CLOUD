@@ -54,7 +54,7 @@ CHROMA_DIR = PROJECT_DIR / "chroma_db"
 CHROMA_COLLECTION = os.getenv("CHROMA_COLLECTION_NAME", "tnnmc_knowledge_base_production_v2")
 
 EMBEDDING_MODEL_NAME = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
-RETRIEVAL_TOP_K = int(os.getenv("RETRIEVAL_TOP_K", "20"))
+RETRIEVAL_TOP_K = int(os.getenv("RETRIEVAL_TOP_K", "50"))
 FINAL_TOP_K = int(os.getenv("FINAL_TOP_K", "3"))
 
 # Logging setup
@@ -293,12 +293,48 @@ class KnowledgeBaseRetriever:
         expansions = []
         if any(w in q_lower for w in ["syllabus", "subject", "subjects", "curriculum", "course structure"]):
             expansions.append("subjects components curriculum programme structure")
-        if any(w in q_lower for w in ["semester", "semesters"]):
-            expansions.append("semesters duration course")
+
+        # Duration queries (Phase 12.3.2)
+        if any(w in q_lower for w in ["years", "how long", "duration", "period", "semesters", "semester", "year"]):
+            expansions.append("programme duration academic years semesters curriculum structure")
+
+        # ANM targeted query expansion
+        if any(w in q_lower for w in ["anm", "auxiliary nurse"]):
+            expansions.append("Auxiliary Nurse Midwife ANM 2 years two academic years diploma female maternal child health")
+
+        # Admission eligibility queries (Phase 12.3.2 & Targeted Stabilization)
+        if any(w in q_lower for w in [
+            "eligibility", "eligible", "admission criteria", "qualifying examination",
+            "qualifying exam", "requirements to join", "requirements to study",
+            "apply for", "can an", "can a"
+        ]):
+            if any(w in q_lower for w in ["anm", "auxiliary nurse"]):
+                expansions.append("admission eligibility criteria ANM 10+2 English minimum 40% aggregate marks age 17 35 female only")
+            elif any(w in q_lower for w in ["post basic", "pb b.sc", "pbbsc", "p.b. b.sc"]):
+                expansions.append("admission eligibility criteria Post Basic B.Sc Nursing Diploma in General Nursing and Midwifery GNM Registered Nurse Registered Midwife RN RM State Nursing Council direct admission")
+            elif any(w in q_lower for w in ["m.sc", "msc", "master", "postgraduate"]):
+                expansions.append("admission eligibility criteria B.Sc. Nursing Degree Post Basic B.Sc RN RM registration clinical experience minimum 55% marks")
+            else:
+                expansions.append("admission eligibility criteria higher secondary 10+2 qualifying subjects minimum marks age")
+
+        # M.Sc seat queries targeted expansion
+        if any(w in q_lower for w in ["m.sc", "msc", "master"]) and any(w in q_lower for w in ["seat", "seats", "seat matrix", "vacancies", "vacancy"]):
+            expansions.append("M.Sc Nursing seat matrix speciality-wise counselling Selection Committee DMER affiliated nursing institutions")
+
+        # Arts / Commerce / Non-science stream queries (Phase 12.3.2 Stabilization)
+        if any(w in q_lower for w in ["art", "arts", "commerce", "humanities", "stream", "vocational", "other subject"]):
+            expansions.append("10% of seats 10% seat subject group Subject not specified in items i and ii qualifying examination subjects vocational arts")
+
+        # GNM to M.Sc pathway queries (Phase 12.3.2 Closure)
+        if any(w in q_lower for w in ["gnm", "general nursing"]) and any(w in q_lower for w in ["m.sc", "msc", "master"]):
+            expansions.append("Post Basic B.Sc Nursing degree prerequisite eligibility upgrade M.Sc Nursing")
+
         if any(w in q_lower for w in ["fee", "fees", "cost", "tuition"]):
             expansions.append("fee structure tuition payment")
         if any(w in q_lower for w in ["stipend", "salary"]):
             expansions.append("stipend allowance remuneration")
+        if any(w in q_lower for w in ["boy", "boys", "male", "men", "gender", "female", "girl", "girls", "women", "sex"]):
+            expansions.append("gender eligibility male female candidates admission rules")
 
         expanded_query = f"{question} {' '.join(expansions)}" if expansions else question
         query_vector = self.encode_query(expanded_query)
@@ -335,8 +371,9 @@ class KnowledgeBaseRetriever:
         # Step 5: Cross-Encoder Reranking
         t_rerank0 = time.time()
         final_count = min(final_top_k, len(candidates))
+        rerank_question = expanded_query if expansions else question
         reranked = self.reranker.rerank(
-            question=question,
+            question=rerank_question,
             passages=candidates,
             top_k=final_count
         )

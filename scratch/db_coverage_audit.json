@@ -1,0 +1,196 @@
+{
+  "total_count": 2945,
+  "source_files": {
+    "TN_MSc_Nursing_2026_27_RAG_Knowledge_Base.json": 762,
+    "BSC_NURSING_COLLEGE_ALLOTMENT.json": 458,
+    "BSC_NURSING_R2_VACANCY.json": 351,
+    "BSc_Nursing_Tamil_Nadu_2026-27_RAG_Knowledge_Base.json": 192,
+    "NP_Critical_Care_RAG_Knowledge_Base.json": 173,
+    "Post_Basic_BSc_Nursing_Tamil_Nadu_RAG_Knowledge_Base.json": 171,
+    "TN_DGNM_2026_27_RAG_Knowledge_Base.json": 160,
+    "india_career_pathways.json": 156,
+    "india_higher_education.json": 139,
+    "TN_Post_Basic_Diploma_Nursing_2026_27_RAG_Knowledge_Base.json": 131,
+    "BSc_Nursing_Regulation_2023_24_RAG_Knowledge_Base.json": 74,
+    "tnnmc_registrations_faqs.json": 43,
+    "india_nursing_jobs.json": 41,
+    "international_career_certifications.json": 37,
+    "international_nursing_jobs.json": 17,
+    "counselling_schedule.json": 11,
+    "gender_eligibility_regulations.json": 8,
+    "international_higher_education.json": 8,
+    "TNNMC_NOC_Foreign_Verification_Circular_RAG_Knowledge_Base.json": 7,
+    "BSC_NURSING_R1_VACANCY.json": 6
+  },
+  "qualifications": {
+    "Uncategorized": 2122,
+    "B.SC., NURSING (FEMALE)": 338,
+    "B.SC., NURSING (FEMALE) - SELF-FINANCING": 235,
+    "B.SC., NURSING (MALE)": 132,
+    "B.SC., NURSING (MALE / CO-ED) - SELF-FINANCING": 110,
+    "Bachelor of Science in Nursing (B.Sc Nursing)": 3,
+    "Master of Science in Nursing (M.Sc Nursing)": 2,
+    "Auxiliary Nurse Midwife (ANM)": 1,
+    "General Nursing and Midwifery (GNM)": 1,
+    "Post Basic B.Sc Nursing": 1
+  },
+  "programme_text_mentions": {
+    "ANM": 46,
+    "GNM": 245,
+    "B.Sc Nursing": 680,
+    "Post Basic B.Sc Nursing": 335,
+    "M.Sc Nursing": 71
+  },
+  "samples": {
+    "ANM": [
+      {
+        "id": "gender_eligibility_gender_elig_inc_anm_003_chunk_0",
+        "file": "gender_eligibility_regulations.json",
+        "snippet": "Document: Authoritative Gender Eligibility Regulations\nTopic: Auxiliary Nurse Midwife (ANM) Gender Restriction \u2014 National Regulation (India)\nProgramme: Auxiliary Nurse Midwifery (ANM 2-Year Diploma)\nJ"
+      },
+      {
+        "id": "india_career_pathways_matrix_setting_1_Government_Hospital_chunk_0",
+        "file": "india_career_pathways.json",
+        "snippet": "Healthcare Setting 1: Government Hospital\nJurisdiction: India\n\nRole Allocations by Qualification Group:\n- ANM: ANM, MCH Worker, Immunization Worker\n- GNM: Staff Nurse, Ward Nurse\n- Post_Basic_BSc: Sta"
+      },
+      {
+        "id": "india_career_pathways_matrix_setting_2_Private_Hospital_chunk_0",
+        "file": "india_career_pathways.json",
+        "snippet": "Healthcare Setting 2: Private Hospital\nJurisdiction: India\n\nRole Allocations by Qualification Group:\n- ANM: ANM, Clinic Nurse, Patient Care Support\n- GNM: Staff Nurse, Ward Nurse\n- Post_Basic_BSc: Sta"
+      },
+      {
+        "id": "india_career_pathways_matrix_setting_3_Teaching_Hospital_chunk_0",
+        "file": "india_career_pathways.json",
+        "snippet": "Healthcare Setting 3: Teaching Hospital\nJurisdiction: India\n\nRole Allocations by Qualification Group:\n- ANM: ANM, Patient Care Support\n- GNM: Staff Nurse, Ward Nurse\n- Post_Basic_BSc: Staff Nurse, Cli"
+      },
+      {
+        "id": "india_career_pathways_matrix_setting_4_Corporate_Hospital_chunk_0",
+        "file": "india_career_pathways.json",
+        "snippet": "Healthcare Setting 4: Corporate Hospital\nJurisdiction: India\n\nRole Allocations by Qualification Group:\n- ANM: ANM, Patient Care Support\n- GNM: Staff Nurse, Ward Nurse\n- Post_Basic_BSc: Staff Nurse\n- B"
+      }
+    ],
+    "GNM": [
+      {
+        "id": "gender_eligibility_gender_elig_inc_gnm_002_chunk_0",
+        "file": "gender_eligibility_regulations.json",
+        "snippet": "Document: Authoritative Gender Eligibility Regulations\nTopic: General Nursing and Midwifery (GNM) Gender Eligibility \u2014 National Guidelines (India)\nProgramme: Diploma in General Nursing and Midwifery ("
+      },
+      {
+        "id": "gender_eligibility_gender_elig_inc_anm_003_chunk_0",
+        "file": "gender_eligibility_regulations.json",
+        "snippet": "Document: Authoritative Gender Eligibility Regulations\nTopic: Auxiliary Nurse Midwife (ANM) Gender Restriction \u2014 National Regulation (India)\nProgramme: Auxiliary Nurse Midwifery (ANM 2-Year Diploma)\nJ"
+      },
+      {
+        "id": "gender_eligibility_gender_elig_tn_dgnm_005_chunk_0",
+        "file": "gender_eligibility_regulations.json",
+        "snippet": "Document: Authoritative Gender Eligibility Regulations\nTopic: Tamil Nadu Diploma in General Nursing and Midwifery (DGNM) Gender Admission Rules\nProgramme: Diploma in General Nursing and Midwifery (DGN"
+      },
+      {
+        "id": "gender_eligibility_gender_elig_distinction_007_chunk_0",
+        "file": "gender_eligibility_regulations.json",
+        "snippet": "Document: Authoritative Gender Eligibility Regulations\nTopic: Distinction Between Universal Nursing Eligibility and Institution-Specific Gender Policies\nProgramme: All Nursing Programmes (B.Sc Nursing"
+      },
+      {
+        "id": "gender_eligibility_gender_elig_career_male_008_chunk_0",
+        "file": "gender_eligibility_regulations.json",
+        "snippet": "Document: Authoritative Gender Eligibility Regulations\nTopic: Career Pathways and Nursing Officer Eligibility for Male Candidates in India\nProgramme: Nursing Career Opportunities & Government Jobs (B."
+      }
+    ],
+    "B.Sc Nursing": [
+      {
+        "id": "gender_eligibility_gender_elig_inc_bsc_001_chunk_0",
+        "file": "gender_eligibility_regulations.json",
+        "snippet": "Document: Authoritative Gender Eligibility Regulations\nTopic: B.Sc. Nursing Gender Eligibility \u2014 National Regulations (India)\nProgramme: B.Sc. Nursing (Basic B.Sc. Nursing 4-Year Degree Course)\nJurisd"
+      },
+      {
+        "id": "bsc_nursing_r1_vacancy_sec_2_part_1_chunk_0",
+        "file": "BSC_NURSING_R1_VACANCY.json",
+        "snippet": "Document: B.Sc Nursing Round 1 Vacancy Position\nRound: R1 (Session: 2026-2027)\nCourse: B.SC., NURSING (MALE)\nInstitution Type: Government Colleges\nCategory: Male\nSection: B.SC., NURSING (MALE) (Part 1"
+      },
+      {
+        "id": "bsc_nursing_r1_vacancy_sec_2_part_3_chunk_0",
+        "file": "BSC_NURSING_R1_VACANCY.json",
+        "snippet": "Document: B.Sc Nursing Round 1 Vacancy Position\nRound: R1 (Session: 2026-2027)\nCourse: B.SC., NURSING (MALE)\nInstitution Type: Government Colleges\nCategory: Male\nSection: B.SC., NURSING (MALE) (Part 3"
+      },
+      {
+        "id": "bsc_nursing_r1_vacancy_sec_3_part_1_chunk_0",
+        "file": "BSC_NURSING_R1_VACANCY.json",
+        "snippet": "Document: B.Sc Nursing Round 1 Vacancy Position\nRound: R1 (Session: 2026-2027)\nCourse: B.SC., NURSING (FEMALE)\nInstitution Type: Government Colleges\nCategory: Female\nSection: B.SC., NURSING (FEMALE) ("
+      },
+      {
+        "id": "gender_eligibility_gender_elig_inc_anm_003_chunk_0",
+        "file": "gender_eligibility_regulations.json",
+        "snippet": "Document: Authoritative Gender Eligibility Regulations\nTopic: Auxiliary Nurse Midwife (ANM) Gender Restriction \u2014 National Regulation (India)\nProgramme: Auxiliary Nurse Midwifery (ANM 2-Year Diploma)\nJ"
+      }
+    ],
+    "Post Basic B.Sc Nursing": [
+      {
+        "id": "gender_eligibility_gender_elig_distinction_007_chunk_0",
+        "file": "gender_eligibility_regulations.json",
+        "snippet": "Document: Authoritative Gender Eligibility Regulations\nTopic: Distinction Between Universal Nursing Eligibility and Institution-Specific Gender Policies\nProgramme: All Nursing Programmes (B.Sc Nursing"
+      },
+      {
+        "id": "TN_Post_Basic_Diploma_Nursing_2026_27_RAG_Knowledge_Base_record_TNPBDN00034_chunk_0",
+        "file": "TN_Post_Basic_Diploma_Nursing_2026_27_RAG_Knowledge_Base.json",
+        "snippet": "Document: Tamil Nadu Post Basic Diploma Nursing Courses \u2014 PDF-Only Extraction \u2014 2026\u20132027\nTitle: Table 2 \u2014 row 7\nCategory: structured_table\nSource: {'file_name': 'TN_Post_Basic_Diploma_Nursing_2026_27"
+      },
+      {
+        "id": "TN_Post_Basic_Diploma_Nursing_2026_27_RAG_Knowledge_Base_record_TNPBDN00042_chunk_0",
+        "file": "TN_Post_Basic_Diploma_Nursing_2026_27_RAG_Knowledge_Base.json",
+        "snippet": "Document: Tamil Nadu Post Basic Diploma Nursing Courses \u2014 PDF-Only Extraction \u2014 2026\u20132027\nTitle: Table 3 \u2014 row 9\nCategory: structured_table\nSource: {'file_name': 'TN_Post_Basic_Diploma_Nursing_2026_27"
+      },
+      {
+        "id": "TN_Post_Basic_Diploma_Nursing_2026_27_RAG_Knowledge_Base_record_TNPBDN00047_chunk_0",
+        "file": "TN_Post_Basic_Diploma_Nursing_2026_27_RAG_Knowledge_Base.json",
+        "snippet": "Document: Tamil Nadu Post Basic Diploma Nursing Courses \u2014 PDF-Only Extraction \u2014 2026\u20132027\nTitle: Table 4 \u2014 row 5\nCategory: structured_table\nSource: {'file_name': 'TN_Post_Basic_Diploma_Nursing_2026_27"
+      },
+      {
+        "id": "TN_Post_Basic_Diploma_Nursing_2026_27_RAG_Knowledge_Base_record_TNPBDN00007_chunk_0",
+        "file": "TN_Post_Basic_Diploma_Nursing_2026_27_RAG_Knowledge_Base.json",
+        "snippet": "Document: Tamil Nadu Post Basic Diploma Nursing Courses \u2014 PDF-Only Extraction \u2014 2026\u20132027\nTitle: 5. Institutions\nCategory: section_heading\nSource: {'file_name': 'TN_Post_Basic_Diploma_Nursing_2026_27_"
+      }
+    ],
+    "M.Sc Nursing": [
+      {
+        "id": "india_higher_education_edge_PE-06_chunk_0",
+        "file": "india_higher_education.json",
+        "snippet": "Pathway Progression Edge: PE-06\nEdge Category: Academic/Professional Progression\nFrom Stage: M.Sc Nursing\nTo Stage: Assistant Professor / Lecturer\nStatus: Possible pathway - subject to the requirement"
+      },
+      {
+        "id": "NP_Critical_Care_RAG_Knowledge_Base_record_NPCC00003_chunk_0",
+        "file": "NP_Critical_Care_RAG_Knowledge_Base.json",
+        "snippet": "Document: Nurse Practitioner in Critical Care \u2014 PDF-Only Final Extraction\nTitle: General Information\nCategory: General Information\nSource: {'file_name': 'NP_Critical_Care_PDF_Only_Final_Extraction.doc"
+      },
+      {
+        "id": "india_higher_education_edge_PE-02_chunk_0",
+        "file": "india_higher_education.json",
+        "snippet": "Pathway Progression Edge: PE-02\nEdge Category: Academic/Professional Progression\nFrom Stage: B.Sc / Post Basic B.Sc Nursing + registration\nTo Stage: M.Sc Nursing\nStatus: Possible pathway - subject to "
+      },
+      {
+        "id": "india_higher_education_edge_PE-04_chunk_0",
+        "file": "india_higher_education.json",
+        "snippet": "Pathway Progression Edge: PE-04\nEdge Category: Academic/Professional Progression\nFrom Stage: M.Sc Nursing\nTo Stage: Ph.D. Nursing\nStatus: Possible pathway - subject to the requirements of the specific"
+      },
+      {
+        "id": "india_higher_education_hs_CR-006_chunk_0",
+        "file": "india_higher_education.json",
+        "snippet": "Higher Study: M.Sc Nursing\nSpecialization: Child Health (Paediatric) Nursing\nCareer Area: Specialization (clinical)\nCareer Role: Assistant Professor - Child Health Nursing (post code CONFRD-007)\nRole "
+      }
+    ]
+  },
+  "duplicate_groups_count": 20,
+  "seat_records": {
+    "BSC_NURSING_COLLEGE_ALLOTMENT.json": 458,
+    "BSC_NURSING_R2_VACANCY.json": 179,
+    "TN_DGNM_2026_27_RAG_Knowledge_Base.json": 69,
+    "india_higher_education.json": 6,
+    "BSC_NURSING_R1_VACANCY.json": 6,
+    "BSc_Nursing_Tamil_Nadu_2026-27_RAG_Knowledge_Base.json": 6,
+    "TN_MSc_Nursing_2026_27_RAG_Knowledge_Base.json": 6,
+    "TN_Post_Basic_Diploma_Nursing_2026_27_RAG_Knowledge_Base.json": 5,
+    "Post_Basic_BSc_Nursing_Tamil_Nadu_RAG_Knowledge_Base.json": 4,
+    "counselling_schedule.json": 4,
+    "gender_eligibility_regulations.json": 2,
+    "NP_Critical_Care_RAG_Knowledge_Base.json": 1
+  }
+}

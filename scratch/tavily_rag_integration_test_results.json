@@ -1,0 +1,74 @@
+[
+  {
+    "id": "TEST_01",
+    "name": "ANM duration routing and grounding",
+    "status": "PASS",
+    "details": "Mode: RAG_ONLY | Sources: ['india_career_pathways.json', 'india_nursing_jobs.json', 'india_higher_education.json']"
+  },
+  {
+    "id": "TEST_02",
+    "name": "GNM eligibility routing and grounding",
+    "status": "PASS",
+    "details": "Mode: RAG_ONLY | Sources: ['india_career_pathways.json', 'india_nursing_jobs.json', 'india_higher_education.json']"
+  },
+  {
+    "id": "TEST_03",
+    "name": "Latest TN counselling schedule routing to Web",
+    "status": "PASS",
+    "details": "Mode: WEB_ONLY | Web Sources: 2"
+  },
+  {
+    "id": "TEST_04",
+    "name": "Current recruitment notification routing to Web",
+    "status": "PASS",
+    "details": "Mode: WEB_ONLY | Web Results: 3"
+  },
+  {
+    "id": "TEST_05",
+    "name": "Hybrid eligibility + deadline routing to BOTH",
+    "status": "PASS",
+    "details": "Mode: BOTH | Internal: True | Web: True"
+  },
+  {
+    "id": "TEST_06",
+    "name": "Tavily API failure graceful fallback to RAG",
+    "status": "PASS",
+    "details": "Answer length: 256 chars | Success: True"
+  },
+  {
+    "id": "TEST_07",
+    "name": "Missing API key returns safe error without crashing",
+    "status": "PASS",
+    "details": "Error: Tavily API key is not configured."
+  },
+  {
+    "id": "TEST_08",
+    "name": "Empty web search results produce grounded non-conclusion",
+    "status": "PASS",
+    "details": "Answer snippet: The current official notification or schedule could not be verified from official records at this ti..."
+  },
+  {
+    "id": "TEST_09",
+    "name": "Outdated notification preference test (prefers newest October 30 date)",
+    "status": "PASS",
+    "details": "Answer: The last date for Round 1 choice filling in Tamil Nadu is October 30, 2026."
+  },
+  {
+    "id": "TEST_10",
+    "name": "Conflicting official sources disclosure test",
+    "status": "PASS",
+    "details": "Answer: Tamil Nadu B.Sc Nursing session begins on November 5, 2026...."
+  },
+  {
+    "id": "TEST_11",
+    "name": "Multi-turn follow-up question contextualization and routing",
+    "status": "PASS",
+    "details": "Rewritten query: 'What is the start date for B.Sc Nursing counselling in Tamil Nadu?' | Mode: WEB_ONLY"
+  },
+  {
+    "id": "TEST_12",
+    "name": "Phase 12 baseline regression check (B.Sc boy & Arts GNM)",
+    "status": "PASS",
+    "details": "Boy opening: 'Yes, a boy can study B.Sc. Nursing in In' | Arts opening: 'Yes, an Arts student can apply for GNM i'"
+  }
+]

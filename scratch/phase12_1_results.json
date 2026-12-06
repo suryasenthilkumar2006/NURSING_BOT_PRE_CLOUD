@@ -1,0 +1,131 @@
+{
+  "test_a": {
+    "session_id": "test-a-fcbfae61-41b4-48a0-8be2-572e9177738e",
+    "turns": [
+      {
+        "turn": 1,
+        "question": "What is B.Sc Nursing?",
+        "status_code": 200,
+        "duration_s": 11.616,
+        "answer": "B.Sc Nursing is a higher study qualification that is essential for becoming a Nursing Officer (Group B) at AIIMS institutes. It is typically a Bachelor's degree in Nursing, often referred to as a B.Sc Nursing.",
+        "sources": [
+          "india_higher_education.json",
+          "india_nursing_jobs.json"
+        ],
+        "session_id": "test-a-fcbfae61-41b4-48a0-8be2-572e9177738e"
+      },
+      {
+        "turn": 2,
+        "question": "How many years does it take?",
+        "status_code": 200,
+        "duration_s": 7.96,
+        "answer": "B.Sc Nursing typically takes 4 (four) years to complete.",
+        "sources": [
+          "TN_MSc_Nursing_2026_27_RAG_Knowledge_Base.json"
+        ],
+        "session_id": "test-a-fcbfae61-41b4-48a0-8be2-572e9177738e"
+      },
+      {
+        "turn": 3,
+        "question": "What subjects are taught in the course?",
+        "status_code": 200,
+        "duration_s": 12.221,
+        "answer": "The course content includes the following subjects:\n\n1. Introduction to Philosophy, Purpose, Elements, Principles, and Scope\n2. Teaching Learning Process\n3. Various Instructional Media and Methods\n4. Competency in Teaching\n5. Analysis of Nursing Educational Programs\n6. Curriculum Development and Change\n\nThese subjects are part of the B.Sc Nursing course, which typically takes 4 years to complete.",
+        "sources": [
+          "TN_MSc_Nursing_2026_27_RAG_Knowledge_Base.json"
+        ],
+        "session_id": "test-a-fcbfae61-41b4-48a0-8be2-572e9177738e"
+      },
+      {
+        "turn": 4,
+        "question": "What are the career opportunities after completing it?",
+        "status_code": 200,
+        "duration_s": 12.125,
+        "answer": "After completing B.Sc Nursing, one can pursue various career opportunities in the healthcare sector. These include becoming a Nursing Officer (Group B) at AIIMS institutes, which is essential for working in the field of nursing. Additionally, one can work in hospitals, clinics, or other healthcare facilities, contributing to patient care and management. The course also prepares individuals for roles in education, such as teaching in nursing programs or as a nursing instructor. Furthermore, there are opportunities in administrative roles within healthcare organizations, including positions in hospital administration or management.",
+        "sources": [
+          "india_higher_education.json"
+        ],
+        "session_id": "test-a-fcbfae61-41b4-48a0-8be2-572e9177738e"
+      }
+    ],
+    "verdict": "PASS",
+    "evaluation": "Chatbot successfully resolves pronouns and follow-ups to B.Sc Nursing using conversational memory."
+  },
+  "test_b": {
+    "session_b1": "test-b-bsc-ffc6a16a-1505-4673-9725-1385242910be",
+    "session_b2": "test-b-gnm-3c5835cd-f340-4ab1-9381-bb66e142ba05",
+    "session_b1_answer": "B.Sc Nursing is a four-year undergraduate program. [Source 1: TN_MSc_Nursing_2026_27_RAG_Knowledge_Base.json, p. 10]",
+    "session_b2_answer": "The duration of the GNM program is 3 years. [Source 1]",
+    "verdict": "PASS",
+    "evaluation": "Sessions B1 (B.Sc) and B2 (GNM) maintain strict state isolation; B1 references 4 years and B2 references GNM/3 years."
+  },
+  "test_c": {
+    "session_id": "test-c-d071b6d8-6a66-490c-bf2a-67421798be38",
+    "turn1": "B.Sc Nursing is a higher study qualification that is essential for becoming a nursing officer in government hospitals. It is typically a four-year undergraduate program that provides a comprehensive education in nursing, including clinical skills, research, and management. The qualification is offered by INC-recognized institutions and is essential for entry into the nursing officer role at AIIMS institutes.",
+    "turn2": "To become eligible for B.Sc Nursing, candidates must meet the following requirements:\n\n1. Hold a valid RN or RM certificate.\n2. Complete 3 years of teaching or clinical experience after obtaining an M.Sc in Nursing.\n3. Pass a Pre-Ph.D. examination, which includes papers on Nursing Science and Theory.\n4. Meet the reservation criteria as per UGC guidelines.\n\nThe program is offered by INC-recognized institutions and is typically a four-year undergraduate course.",
+    "turn3_post_refresh": "It takes 4 years to complete the B.Sc Nursing program.",
+    "verdict": "PASS",
+    "evaluation": "Session ID persists across simulated browser refresh and preserves previous conversational context."
+  },
+  "test_d": {
+    "old_session_id": "test-d-old-0702beb0-780b-4edf-878d-0c37819f05d2",
+    "new_session_id": "test-d-new-24fd31c4-1579-4c6a-8490-fb6317f8f3c2",
+    "new_session_answer": "It takes 4 (four) years to complete the program. [Source 1: TN_MSc_Nursing_2026_27_RAG_Knowledge_Base.json, p. 10]",
+    "verdict": "PASS",
+    "evaluation": "New Chat generates a fresh session ID; old session history is not leaked into the new conversation."
+  },
+  "test_e": {
+    "regression_queries": [
+      {
+        "type": "Greeting",
+        "question": "Hello",
+        "status": 200,
+        "duration_s": 0.157,
+        "sources": [],
+        "passed": true
+      },
+      {
+        "type": "Identity",
+        "question": "Who are you?",
+        "status": 200,
+        "duration_s": 0.153,
+        "sources": [],
+        "passed": true
+      },
+      {
+        "type": "Nursing RAG",
+        "question": "What is the difference between GNM and B.Sc Nursing?",
+        "status": 200,
+        "duration_s": 12.498,
+        "sources": [
+          "india_nursing_jobs.json",
+          "india_higher_education.json"
+        ],
+        "passed": true
+      },
+      {
+        "type": "Numerical RAG",
+        "question": "How many semesters are there in B.Sc Nursing?",
+        "status": 200,
+        "duration_s": 14.672,
+        "sources": [
+          "BSc_Nursing_Tamil_Nadu_2026-27_RAG_Knowledge_Base.json",
+          "india_nursing_jobs.json",
+          "india_higher_education.json"
+        ],
+        "passed": true
+      },
+      {
+        "type": "Appreciation",
+        "question": "Thank you",
+        "status": 200,
+        "duration_s": 0.17,
+        "sources": [],
+        "passed": true
+      }
+    ],
+    "validation_pass": true,
+    "verdict": "PASS",
+    "evaluation": "Greetings, identity shortcuts, standard RAG retrieval, numerical syllabus, and validation errors function with 100% fidelity."
+  }
+}

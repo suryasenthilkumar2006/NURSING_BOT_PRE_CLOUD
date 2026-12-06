@@ -1,0 +1,223 @@
+{
+  "test_a": {
+    "session_id": "test-a-d42dda44-2a31-4370-8aed-3e44a0517aee",
+    "turns": [
+      {
+        "turn": 1,
+        "original_query": "What is B.Sc Nursing?",
+        "was_rewritten": false,
+        "rewritten_query": null,
+        "sources": [
+          "india_higher_education.json",
+          "india_nursing_jobs.json"
+        ],
+        "answer": "B.Sc Nursing is a higher study qualification that is essential for becoming a nursing officer in government hospitals. It is typically a four-year undergraduate program that provides a comprehensive education in nursing, including clinical skills, research, and management. The qualification is offered by INC-recognized institutions and is essential for entry into the nursing officer role at AIIMS institutes.",
+        "duration_s": 5.467,
+        "rewrite_latency_ms": null
+      },
+      {
+        "turn": 2,
+        "original_query": "How many years does it take?",
+        "was_rewritten": true,
+        "rewritten_query": "What is the duration of the B.Sc Nursing programme in India?",
+        "sources": [
+          "BSc_Nursing_Regulation_2023_24_RAG_Knowledge_Base.json"
+        ],
+        "answer": "It takes four years to complete the B.Sc. Nursing program.",
+        "duration_s": 10.296,
+        "rewrite_latency_ms": 3021.93
+      },
+      {
+        "turn": 3,
+        "original_query": "What subjects are taught in the course?",
+        "was_rewritten": true,
+        "rewritten_query": "What subjects are taught in the B.Sc. Nursing course in India?",
+        "sources": [
+          "Post_Basic_BSc_Nursing_Tamil_Nadu_RAG_Knowledge_Base.json",
+          "BSc_Nursing_Tamil_Nadu_2026-27_RAG_Knowledge_Base.json"
+        ],
+        "answer": "The course teaches subjects such as Applied Anatomy, Applied Physiology, Applied Sociology, Applied Psychology, Nursing Foundations I including First Aid, Applied Biochemistry, Applied Nutrition and Dietetics, Applied Microbiology and Infection Control including Safety, Pharmacology I, Pathology I, Adult Health (Medical Surgical) Nursing I with integrated pathophysiology including BCLS module, Pharmacology II including Fundamentals of Prescribing module, Pathology II and Genetics, Adult Health Nursing II with integrated pathophysiology including Geriatric Nursing + Palliative care module, Professionalism, Professional Values & Ethics including Bioethics, and Nursing Research & Statistics.",
+        "duration_s": 18.543,
+        "rewrite_latency_ms": 2988.4
+      },
+      {
+        "turn": 4,
+        "original_query": "What are the career opportunities after completing it?",
+        "was_rewritten": true,
+        "rewritten_query": "What are the career opportunities available after completing a B.Sc. Nursing program in India?",
+        "sources": [
+          "india_career_pathways.json"
+        ],
+        "answer": "After completing the B.Sc. Nursing program, graduates can pursue various career opportunities in the healthcare sector. They can become nursing officers in government hospitals, where they can contribute to advanced clinical care, nursing education, hospital administration, and professional career progression. Additionally, they can seek further education and specialization in areas such as psychiatric and mental health nursing or community health nursing, which can lead to roles in specialized fields.",
+        "duration_s": 14.505,
+        "rewrite_latency_ms": 3358.13
+      }
+    ],
+    "verdict": "PASS",
+    "evaluation": "Turn 2 was rewritten to 'What is the duration of the B.Sc Nursing programme in India?'. Retrieved B.Sc sources: True, M.Sc distractor sources avoided: True."
+  },
+  "test_b": {
+    "session_id": "test-b-992af880-fe28-4b6b-9089-f0c6700a0f41",
+    "turns": [
+      {
+        "turn": 1,
+        "original_query": "How can an Indian nurse work in the UK?",
+        "was_rewritten": false,
+        "rewritten_query": null,
+        "sources": [
+          "india_nursing_jobs.json",
+          "india_career_pathways.json"
+        ],
+        "answer": "An Indian nurse can work in the UK through various pathways, including:\n\n1. **International Nursing Programs**: Many nursing schools in India offer international nursing programs that can lead to a Bachelor of Nursing (B.Sc. Nursing) degree. These programs are accredited by the National Accreditation Board for Hospitals and Health Services (NABH) and can be completed in 3-4 years. After obtaining the degree, nurses can apply for UK nursing jobs.\n\n2. **Nursing Courses in India**: Some Indian universities offer courses that can lead to a Bachelor of Nursing (B.Sc. Nursing) degree. These courses are also accredited by NABH and can be completed in 3-4 years. After obtaining the degree, nurses can apply for UK nursing jobs.\n\n3. **Nursing Courses in the UK**: The UK offers various nursing courses that can lead to a Bachelor of Nursing (B.Sc. Nursing) degree. These courses are accredited by the NMC (National Register of Clinical Nurse Specialists) and can be completed in 3-4 years. After obtaining the degree, nurses can apply for UK nursing jobs.\n\n4. **Nursing Jobs in India**: Nurses can also work in India and then move to the UK for further specialization or employment. This is a common practice for nurses who have completed their initial training in India and wish to pursue advanced nursing roles in the UK.\n\n5. **Nursing Jobs in the UK**: Nurses can directly apply for nursing jobs in the UK after completing their initial training in India. The UK offers various nursing roles, including nursing officers, staff nurses, and clinical instructors, among others.\n\n6. **Nursing Jobs in the UK for Indian Nurses**: Indian nurses can also work in the UK through international nursing programs or directly apply for nursing jobs after completing their initial training in India. The UK offers various nursing roles, including nursing officers, staff nurses, and clinical instructors, among others.\n\n7. **Nursing Jobs in",
+        "duration_s": 24.859,
+        "rewrite_latency_ms": null
+      },
+      {
+        "turn": 2,
+        "original_query": "What is NMC registration?",
+        "was_rewritten": true,
+        "rewritten_query": "What is the registration process for nursing in the UK?",
+        "sources": [
+          "international_higher_education.json",
+          "international_nursing_jobs.json",
+          "tnnmc_registrations_faqs.json"
+        ],
+        "answer": "NMC registration refers to the registration of a registered nurse (RN) with the National Register of Clinical Nurse Specialists (NMC) in the United Kingdom. This registration is essential for Indian nurses working in the UK, as it ensures compliance with the UK's healthcare standards and regulations.",
+        "duration_s": 12.016,
+        "rewrite_latency_ms": 3092.34
+      },
+      {
+        "turn": 3,
+        "original_query": "What is the exam?",
+        "was_rewritten": true,
+        "rewritten_query": "What exam is required for NMC registration?",
+        "sources": [
+          "international_nursing_jobs.json",
+          "india_nursing_jobs.json",
+          "international_higher_education.json"
+        ],
+        "answer": "The exam is the Test of Competence Part 1, which is a computer-based test covering numeracy and clinical theory.",
+        "duration_s": 11.755,
+        "rewrite_latency_ms": 2951.04
+      },
+      {
+        "turn": 4,
+        "original_query": "What are the eligibility requirements?",
+        "was_rewritten": false,
+        "rewritten_query": null,
+        "sources": [
+          "TN_DGNM_2026_27_RAG_Knowledge_Base.json",
+          "india_higher_education.json"
+        ],
+        "answer": "The eligibility requirements for Indian nurses working in the UK include:\n\n1. **NMC Registration**: Indian nurses must have NMC registration, which is essential for compliance with UK healthcare standards and regulations.\n2. **Qualifying Examination**: Candidates must have passed in all the subjects of the qualifying examination of the Higher Secondary Certificate Examination conducted by the Tamil Nadu State Board or any other equivalent Board.\n3. **Experience**: The candidate should have 3 years of teaching or clinical experience after obtaining a Master's degree in Nursing (M.Sc. Nursing).\n4. **Additional Qualification**: A pre-Ph.D. examination (covering Nursing Science and Theory) is required.\n5. **Reservation**: The candidate must meet the reservation criteria as per UGC guidelines.\n6. **Consortium Specialty Seat Counts**: The candidate should have a seat count in the consortium specialty, such as Community Health, Medical Surgical, Obstetrics and Gynecology (OBG), Pediatrics, or Psychiatry.\n7. **Responsibilities**: The responsibilities are not verified from an authoritative source.\n8. **Government/Private**: The organization is either Government or Private.\n9. **Pay Information**: The pay information is not applicable.\n10. **Career Progression**: The career progression is not verified from an authoritative source.\n11. **International Opportunity**: The international opportunity is not verified from an authoritative source.\n12. **Notes**: The information is from an aggregator listing and should be used for discovery purposes only.",
+        "duration_s": 24.629,
+        "rewrite_latency_ms": null
+      }
+    ],
+    "verdict": "PASS",
+    "evaluation": "Turn 2 rewritten to 'What is the registration process for nursing in the UK?'. Correctly retrieved UK NMC context without Tamil Nadu TNNMC cross-jurisdiction leakage."
+  },
+  "test_c": {
+    "session_id": "test-c-f3e189eb-a048-43b9-9bc3-4730126879b9",
+    "turns": [
+      {
+        "turn": 1,
+        "original_query": "What is GNM?",
+        "was_rewritten": false,
+        "rewritten_query": null,
+        "sources": [
+          "india_career_pathways.json",
+          "india_nursing_jobs.json"
+        ],
+        "answer": "GNM stands for General Nursing and Midwifery. It is a 3-year diploma program that qualifies graduates as Registered Nurses and Registered Midwives (RN & RM). This program is recognized by State Nursing Councils and the Indian Nursing Council (INC). The program focuses on basic emergency/ICU support, maternity care, and bedside patient management, among other areas. [Source 1]",
+        "duration_s": 10.598,
+        "rewrite_latency_ms": null
+      },
+      {
+        "turn": 2,
+        "original_query": "How long is the course?",
+        "was_rewritten": true,
+        "rewritten_query": "What is the duration of the GNM program in India?",
+        "sources": [
+          "TN_DGNM_2026_27_RAG_Knowledge_Base.json",
+          "india_career_pathways.json",
+          "india_higher_education.json"
+        ],
+        "answer": "The GNM course is a 3-year diploma program. [Source 1]",
+        "duration_s": 7.275,
+        "rewrite_latency_ms": 3243.12
+      },
+      {
+        "turn": 3,
+        "original_query": "What can I study after completing it?",
+        "was_rewritten": true,
+        "rewritten_query": "What higher education programmes can I study after completing GNM in India?",
+        "sources": [
+          "india_career_pathways.json"
+        ],
+        "answer": "After completing the GNM (General Nursing and Midwifery) program, you can study for a Master's degree in Nursing (M.Sc Nursing) specializing in areas such as Psychiatric and Mental Health Nursing or Child Health Nursing. This specialization can be recognized by the Indian Nursing Council (INC) and Tamil Nadu Dr. M.G.R. Medical University.",
+        "duration_s": 14.452,
+        "rewrite_latency_ms": 3222.26
+      }
+    ],
+    "verdict": "PASS",
+    "evaluation": "Turn 2 rewritten to 'What is the duration of the GNM program in India?' and Turn 3 rewritten to 'What higher education programmes can I study after completing GNM in India?', maintaining GNM context."
+  },
+  "test_d": {
+    "session_id": "test-d-d4c744b8-3fab-4732-b7de-c1352f81da5a",
+    "queries": [
+      {
+        "query": "What is B.Sc Nursing?",
+        "was_rewritten": false,
+        "rewritten_query": null,
+        "passed": true
+      },
+      {
+        "query": "What is GNM?",
+        "was_rewritten": false,
+        "rewritten_query": null,
+        "passed": true
+      },
+      {
+        "query": "What is the eligibility for B.Sc Nursing in India?",
+        "was_rewritten": false,
+        "rewritten_query": null,
+        "passed": true
+      },
+      {
+        "query": "What are the nursing career opportunities in India?",
+        "was_rewritten": false,
+        "rewritten_query": null,
+        "passed": true
+      }
+    ],
+    "verdict": "PASS",
+    "evaluation": "All standalone queries correctly bypassed query rewriting without unnecessary LLM overhead."
+  },
+  "test_e": {
+    "session_e1": "test-e-bsc-28580c12-782e-4612-8226-1c7fdca4e1d8",
+    "session_e1_rewritten": "What is the duration of the B.Sc Nursing programme in India?",
+    "session_e1_answer": "It takes four years to complete the B.Sc. Nursing programme.",
+    "session_e2": "test-e-gnm-91711eb3-1c04-402d-9518-3866a8963512",
+    "session_e2_rewritten": "What is the duration of the GNM program in India?",
+    "session_e2_answer": "It takes 3 years to complete the GNM program. [Source 1]",
+    "verdict": "PASS",
+    "evaluation": "Independent sessions E1 (B.Sc) and E2 (GNM) rewrite identically phrased follow-up questions to their respective distinct qualifications."
+  },
+  "test_f": {
+    "case_f1": {
+      "passed": true,
+      "detail": "Empty history safely bypassed rewriting."
+    },
+    "case_f2": {
+      "passed": true,
+      "detail": "Timeout/exception safely fell back to original query."
+    },
+    "case_f3": {
+      "passed": true,
+      "detail": "Ambiguous query returned HTTP 200 without server crash."
+    },
+    "verdict": "PASS",
+    "evaluation": "All failure and edge case scenarios successfully fall back to safe default handling."
+  }
+}

@@ -1,0 +1,209 @@
+[
+  {
+    "id": 1,
+    "question": "Who are you",
+    "http_status": 200,
+    "duration_s": 0.036,
+    "answer": "I'm a Nursing Career Assistant designed to help you explore nursing education, eligibility, career opportunities, and higher studies.",
+    "sources": [],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "error": null
+  },
+  {
+    "id": 2,
+    "question": "Can a boy study nursing in India?",
+    "http_status": 200,
+    "duration_s": 14.953,
+    "answer": "No, a boy cannot study nursing in India. The context provided does not mention any specific qualifications or requirements for boys to study nursing in India. The information focuses on the qualifications and requirements for studying nursing in India, including the M.Sc Nursing (Child Health / Pediatric Nursing) and Post Basic Diploma in Pediatric Nursing. There is no mention of any restrictions or requirements for boys to study nursing in India.",
+    "sources": [
+      "india_career_pathways.json",
+      "india_higher_education.json"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "error": null
+  },
+  {
+    "id": 3,
+    "question": "Is NEET compulsory for B.Sc Nursing?",
+    "http_status": 200,
+    "duration_s": 8.085,
+    "answer": "Based on the information provided, NEET (Nursing Education and Training Scheme) is not compulsory for B.Sc Nursing. The context does not mention NEET as a requirement for the B.Sc Nursing program.",
+    "sources": [
+      "india_higher_education.json",
+      "BSc_Nursing_Regulation_2023_24_RAG_Knowledge_Base.json"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "error": null
+  },
+  {
+    "id": 4,
+    "question": "What is the difference between GNM and B.Sc Nursing?",
+    "http_status": 200,
+    "duration_s": 10.105,
+    "answer": "The difference between General Nursing and Midwifery (GNM) and Bachelor of Science in Nursing (B.Sc Nursing) is that the GNM program is a 3-year diploma course recognized by State Nursing Councils and the Indian Nursing Council (INC), qualifying graduates as Registered Nurses and Registered Midwives (RN & RM). The B.Sc Nursing program is a 4-year professional university degree program that provides comprehensive clinical, educational, and research competencies.",
+    "sources": [
+      "india_nursing_jobs.json",
+      "india_higher_education.json"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "error": null
+  },
+  {
+    "id": 5,
+    "question": "How many semesters are there in B.Sc Nursing?",
+    "http_status": 200,
+    "duration_s": 11.292,
+    "answer": "There are eight semesters in the B.Sc. Nursing programme. [Source 1]",
+    "sources": [
+      "BSc_Nursing_Tamil_Nadu_2026-27_RAG_Knowledge_Base.json",
+      "india_nursing_jobs.json",
+      "india_higher_education.json"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "error": null
+  },
+  {
+    "id": 6,
+    "question": "What subjects are taught in the first year?",
+    "http_status": 200,
+    "duration_s": 13.487,
+    "answer": "In the first year, the subjects taught include:\n\n1. **Fundamental Principles, Concepts, Trends, and Issues in Education and Nursing Education**\n2. **Teaching and Evaluation**\n3. **Curriculum Development, Implementation, Maintenance of Standards, and Accreditation of Various Nursing Educational Programs**\n\nThese subjects are designed to provide students with a broad understanding of fundamental principles, concepts, trends, and issues related to education and nursing education, as well as skills in teaching and evaluation, curriculum development, implementation, maintenance of standards, and accreditation of various nursing educational programs.",
+    "sources": [
+      "TN_MSc_Nursing_2026_27_RAG_Knowledge_Base.json"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "error": null
+  },
+  {
+    "id": 7,
+    "question": "How can I apply for nursing admission in Tamil Nadu?",
+    "http_status": 200,
+    "duration_s": 13.387,
+    "answer": "To apply for nursing admission in Tamil Nadu, you must register with the Tamil Nadu Nurses and Midwives Council (TNNMC) as a Nurse and Midwife. You will need to provide a Permanent Registration Certificate in General Nursing and Midwifery or Psychiatry Nursing registered with the TNNMC. Additionally, you should apply for the relevant nursing course in Tamil Nadu, such as B.Sc. Nursing, Post Basic B.Sc. Nursing, or Post Basic Diploma Courses.",
+    "sources": [
+      "tnnmc_registrations_faqs.json",
+      "TN_Post_Basic_Diploma_Nursing_2026_27_RAG_Knowledge_Base.json"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "error": null
+  },
+  {
+    "id": 8,
+    "question": "What if I cannot afford private college fees?",
+    "http_status": 200,
+    "duration_s": 9.127,
+    "answer": "If you cannot afford the private college fees, you may consider applying to self-financing colleges, which are government quota seats. According to the context, 65% of seats in Non-Minority Institutions and 50% in Minority Institutions are available through self-financing colleges. This means that you have a good chance of securing a seat in a self-financing college if you meet the eligibility criteria and apply in the appropriate rounds.",
+    "sources": [
+      "TN_DGNM_2026_27_RAG_Knowledge_Base.json",
+      "counselling_schedule.json"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "error": null
+  },
+  {
+    "id": 9,
+    "question": "What jobs can I get after B.Sc Nursing?",
+    "http_status": 200,
+    "duration_s": 12.796,
+    "answer": "After obtaining a B.Sc Nursing qualification, you can pursue the following career roles:\n\n- Clinical Instructor / Nursing Tutor: Requires a B.Sc Nursing with 1 year of clinical experience.\n- Assistant Professor / Lecturer: Requires an M.Sc Nursing with 3 years of teaching experience.\n- Associate Professor: Requires an M.Sc Nursing with 8 years of total experience, including 5 years post-M.Sc teaching experience.\n- Professor / Vice-Principal: Requires an M.Sc Nursing with 10 years of experience, including 7 years post-M.Sc teaching experience, and a Ph.D. preferred.\n- Principal: Requires an M.Sc Nursing with 15 years of experience, including 12 years post-M.Sc teaching experience, and a Ph.D. desirable.\n\nThese roles typically involve teaching, mentoring, and leading educational programs in nursing.",
+    "sources": [
+      "india_higher_education.json",
+      "india_nursing_jobs.json"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "error": null
+  },
+  {
+    "id": 10,
+    "question": "Can I become a nursing officer?",
+    "http_status": 200,
+    "duration_s": 7.671,
+    "answer": "No, you cannot become a nursing officer based on the information provided. The context does not mention any nursing officer positions or a specific nursing officer career role. The available records only discuss higher education programs and career roles in nursing, including the Master of Science in Nursing (M.Sc Nursing) and the Deputy Nursing Superintendent position in the Indian context.",
+    "sources": [
+      "india_nursing_jobs.json",
+      "india_higher_education.json"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "error": null
+  },
+  {
+    "id": 11,
+    "question": "What can I study after B.Sc Nursing?",
+    "http_status": 200,
+    "duration_s": 6.327,
+    "answer": "After completing a B.Sc Nursing, you can study a two-year postgraduate program in clinical specialties such as Medical-Surgical, Pediatric, OBG, Community Health, or Psychiatric Nursing.",
+    "sources": [
+      "india_higher_education.json",
+      "india_nursing_jobs.json"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "error": null
+  },
+  {
+    "id": 12,
+    "question": "How can I become a registered nurse in the UK?",
+    "http_status": 200,
+    "duration_s": 10.406,
+    "answer": "To become a registered nurse in the UK, you need to obtain a nursing qualification assessed by the NMC (Nursing and Midwifery Council). This qualification can be from any registered nursing qualification, including those from other countries. You will also need to pass the Test of Competence (ToC) for overseas applicants. Registration with the UK NMC is required, and it is important to have a good-standing registration in your home country.",
+    "sources": [
+      "international_higher_education.json",
+      "india_higher_education.json",
+      "india_career_pathways.json"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "error": null
+  },
+  {
+    "id": 13,
+    "question": "Can a GNM graduate work abroad?",
+    "http_status": 200,
+    "duration_s": 9.731,
+    "answer": "Based on the provided context, a GNM (Graduate Nurse-Midwife) graduate can work abroad if they hold a post-licensure American credential (e.g., ANCC, AMSN, BCEN, ONCC, CCI, NNCC) or an overseas advanced practice pathway. These credentials are valid in foreign jurisdictions and can be used to practice nursing abroad. However, the context does not provide specific information about the eligibility requirements or the process for obtaining these credentials. Therefore, the answer is that a GNM graduate can work abroad if they meet the requirements for the specific credential they hold.",
+    "sources": [
+      "india_career_pathways.json"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "error": null
+  },
+  {
+    "id": 14,
+    "question": "Can I become a surgeon after nursing?",
+    "http_status": 200,
+    "duration_s": 12.95,
+    "answer": "No, you cannot become a surgeon after nursing. The context provided does not mention any pathway for becoming a surgeon, and the information is focused on nursing qualifications.",
+    "sources": [
+      "india_nursing_jobs.json",
+      "international_career_certifications.json"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "error": null
+  },
+  {
+    "id": 15,
+    "question": "What is the official 2027 admission deadline?",
+    "http_status": 200,
+    "duration_s": 9.419,
+    "answer": "The official 2027 admission deadline is the last date of joining, which is not explicitly stated in the provided context. [Source 3] indicates that the last date of joining is not provided in the PDF, and therefore, the 2027 admission deadline cannot be determined from the given information.",
+    "sources": [
+      "TN_DGNM_2026_27_RAG_Knowledge_Base.json",
+      "Post_Basic_BSc_Nursing_Tamil_Nadu_RAG_Knowledge_Base.json"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "error": null
+  }
+]

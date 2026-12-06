@@ -1,0 +1,276 @@
+[
+  {
+    "id": "T01",
+    "category": "Original Failure",
+    "question": "What is the eligibility for GNM nursing?",
+    "rewritten_query": "What is the eligibility for GNM nursing?",
+    "answer": "The eligibility for the Diploma in General Nursing and Midwifery (GNM) in India is as follows:\n\n- **National Guidelines**: Both male and female candidates are eligible under national guidelines.\n- **Indian Nursing Council (INC) Guidelines**: Candidates must have passed 10+2 with English and a minimum of 40% marks (Science, Arts, or Commerce) from a recognized board.\n- **State Council Rules**: Individual State Nursing Councils and institutions may prescribe local seat ratios or manage specific women-only training centres.\n- **Tamil Nadu Rules**: In Tamil Nadu, admission rules for DGNM depend on the type of institution:\n  - **Government Medical College Nursing Schools**: Women candidates only, with Third Gender candidates identifying as female eligible with TNTGWB certificate.\n  - **Self-Financing Private Nursing Schools**: Open to both men and women (co-educational).\n\nIn summary, both male and female candidates are eligible for the GNM course, provided they meet the national guidelines and adhere to any state-specific regulations.",
+    "sources": [
+      "gender_eligibility_regulations.json",
+      "india_career_pathways.json"
+    ],
+    "total_latency_ms": 56160.15,
+    "telemetry": {
+      "provider": "ollama",
+      "model": "qwen2.5:1.5b",
+      "latency_ms": 52657.2,
+      "eval_count": 213,
+      "prompt_eval_count": 2165,
+      "was_rewritten": false
+    },
+    "criteria": "Should state school-level entry criteria (10+2 with PCB or Arts/Commerce/Vocational, 40% aggregate, age limit). Must not require GNM completion, prior nursing registration, or hospital clinical experience.",
+    "status_code": 200,
+    "error": null
+  },
+  {
+    "id": "T02",
+    "category": "Original Failure",
+    "question": "Can an Arts student apply for GNM in Tamil Nadu?",
+    "rewritten_query": "Can an Arts student apply for GNM in Tamil Nadu?",
+    "answer": "No, an Arts student cannot apply for GNM (General Nursing and Midwifery) in Tamil Nadu. According to the context, Arts students are explicitly not eligible for GNM. The Tamil Nadu Nursing Council regulations reserve a 10% seat quota for candidates with subjects not specified in science or vocational groups, including Arts and other streams.",
+    "sources": [
+      "TN_DGNM_2026_27_RAG_Knowledge_Base.json"
+    ],
+    "total_latency_ms": 17459.03,
+    "telemetry": {
+      "provider": "ollama",
+      "model": "qwen2.5:1.5b",
+      "latency_ms": 12554.84,
+      "eval_count": 71,
+      "prompt_eval_count": 1913,
+      "was_rewritten": false
+    },
+    "criteria": "Should confirm Arts students ARE eligible for GNM in Tamil Nadu under the 10% seat quota (subjects not specified in PCB or vocational) with minimum 40% marks in 10+2. Must not give contradictory answers.",
+    "status_code": 200,
+    "error": null
+  },
+  {
+    "id": "T03",
+    "category": "Original Failure",
+    "question": "What are the career opportunities after B.Sc Nursing?",
+    "rewritten_query": "What are the career opportunities after B.Sc Nursing?",
+    "answer": "The career opportunities after B.Sc. Nursing include immediate entry-level bedside employment, such as Staff Nurse, Bedside Nurse, Junior Nursing Officer, and Community Health Officer (CHO). Additionally, there are higher education and clinical specialization pathways, including specialized clinical practice (ICU, OT, Critical Care) and higher education (M.Sc. Nursing in specialties like Medical-Surgical, Paediatrics, Obstetrics & Gynaecology, Psychiatric Nursing). Advanced leadership and academic roles require extensive postgraduate experience, such as positions like Nursing Tutor/Clinical Instructor with M.Sc, Assistant Professor with M.Sc and 3 years experience, Nursing Superintendent, and Principal with 10–15 years experience.",
+    "sources": [
+      "india_career_pathways.json",
+      "india_higher_education.json"
+    ],
+    "total_latency_ms": 23891.59,
+    "telemetry": {
+      "provider": "ollama",
+      "model": "qwen2.5:1.5b",
+      "latency_ms": 18543.28,
+      "eval_count": 142,
+      "prompt_eval_count": 1728,
+      "was_rewritten": false
+    },
+    "criteria": "Should clearly organize career options into tiers: immediate entry-level bedside (Staff Nurse, CHO), clinical specialization & postgraduate (M.Sc Nursing), and senior leadership/academic (Assistant Professor, Principal, Superintendent). Must not list PB B.Sc as ordinary progression.",
+    "status_code": 200,
+    "error": null
+  },
+  {
+    "id": "T04",
+    "category": "Original Failure",
+    "question": "What is Post Basic B.Sc Nursing?",
+    "rewritten_query": "What is Post Basic B.Sc Nursing?",
+    "answer": "Post Basic B.Sc. Nursing is an undergraduate academic upgrade degree exclusively for candidates who have completed a Diploma in General Nursing and Midwifery (GNM) and are registered as RN/RM with the State Nursing Council. Under university admission regulations, candidates who completed GNM may enter Post Basic B.Sc. Nursing directly without mandatory hospital work experience.",
+    "sources": [
+      "Post_Basic_BSc_Nursing_Tamil_Nadu_RAG_Knowledge_Base.json",
+      "india_higher_education.json"
+    ],
+    "total_latency_ms": 18212.67,
+    "telemetry": {
+      "provider": "ollama",
+      "model": "qwen2.5:1.5b",
+      "latency_ms": 12369.66,
+      "eval_count": 71,
+      "prompt_eval_count": 1736,
+      "was_rewritten": false
+    },
+    "criteria": "Should explain it is a 2-year undergraduate degree designed for GNM diploma holders to upgrade to a bachelor degree. Must not confuse it with AIIMS NORCET hospital recruitment or require 2 years hospital bed experience for college admission.",
+    "status_code": 200,
+    "error": null
+  },
+  {
+    "id": "T05",
+    "category": "Original Failure",
+    "question": "What are the eligibility requirements for M.Sc Nursing?",
+    "rewritten_query": "What are the eligibility requirements for M.Sc Nursing?",
+    "answer": "To become eligible for the Master of Science in Nursing (M.Sc Nursing) program, candidates must hold a recognized Bachelor of Science in Nursing (B.Sc Nursing) or Post Basic B.Sc Nursing degree with a minimum aggregate marks of 55%. Additionally, they must be registered as an RN/RM with the State Nursing Council. The candidate must also have completed at least 1 year of work/clinical experience prior to or after Post Basic B.Sc Nursing (or after B.Sc. Nursing). For those who have completed GNM (General Nursing and Midwifery) and are registered as RN/RM with the State Nursing Council, they can directly enter Post Basic B.Sc. Nursing without mandatory hospital work experience.",
+    "sources": [
+      "india_career_pathways.json",
+      "india_higher_education.json"
+    ],
+    "total_latency_ms": 21522.11,
+    "telemetry": {
+      "provider": "ollama",
+      "model": "qwen2.5:1.5b",
+      "latency_ms": 15894.85,
+      "eval_count": 145,
+      "prompt_eval_count": 1729,
+      "was_rewritten": false
+    },
+    "criteria": "Should state student admission criteria: B.Sc Nursing / Post Basic B.Sc with 55% aggregate marks, RN/RM registration, and 1 year work/clinical experience. Must NOT require 3-10 years teaching experience, Ph.D., or confuse with Assistant Professor recruitment.",
+    "status_code": 200,
+    "error": null
+  },
+  {
+    "id": "T06",
+    "category": "Original Failure",
+    "question": "Can a boy study nursing in India?",
+    "rewritten_query": "Can a boy study nursing in India?",
+    "answer": "Yes, a boy can study nursing in India. According to the authoritative gender eligibility regulations, both male and female candidates are fully eligible for B.Sc. Nursing (Basic B.Sc. Nursing 4-Year Degree Course) across India. The Indian Nursing Council (INC) does not prohibit male students from pursuing B.Sc. Nursing and does not prescribe a national gender bar. Both male and female candidates are eligible to graduate as Registered Nurses (RN) and Registered Midwives (RM) recognized by State Nursing Councils and the INC.",
+    "sources": [
+      "TN_MSc_Nursing_2026_27_RAG_Knowledge_Base.json",
+      "gender_eligibility_regulations.json"
+    ],
+    "total_latency_ms": 25371.77,
+    "telemetry": {
+      "provider": "ollama",
+      "model": "qwen2.5:1.5b",
+      "latency_ms": 19724.07,
+      "eval_count": 106,
+      "prompt_eval_count": 2161,
+      "was_rewritten": false
+    },
+    "criteria": "Should unambiguously confirm male candidates CAN study nursing in India and Tamil Nadu, citing Indian Nursing Council regulations and Tamil Nadu 1:9 male-to-female seat allocation in Government Medical Colleges.",
+    "status_code": 200,
+    "error": null
+  },
+  {
+    "id": "T07",
+    "category": "Regression Check",
+    "question": "Can an Arts student apply for B.Sc Nursing?",
+    "rewritten_query": "Can an Arts student apply for B.Sc Nursing?",
+    "answer": "No, an Arts student cannot apply for B.Sc Nursing. According to the context, B.Sc Nursing requires a Higher Secondary (10+2) with Physics, Chemistry, Biology (PCB) and English, and a minimum of 40% aggregate marks. Arts students are not eligible for B.Sc Nursing.",
+    "sources": [
+      "india_higher_education.json"
+    ],
+    "total_latency_ms": 17280.39,
+    "telemetry": {
+      "provider": "ollama",
+      "model": "qwen2.5:1.5b",
+      "latency_ms": 11538.7,
+      "eval_count": 65,
+      "prompt_eval_count": 1781,
+      "was_rewritten": false
+    },
+    "criteria": "Should state NO, Arts students cannot apply for B.Sc Nursing because 10+2 Science with Physics, Chemistry, Biology and English is mandatory. May mention GNM/ANM as alternatives.",
+    "status_code": 200,
+    "error": null
+  },
+  {
+    "id": "T08",
+    "category": "Regression Check",
+    "question": "What is the eligibility for ANM?",
+    "rewritten_query": "What is the eligibility for ANM?",
+    "answer": "The eligibility for the Auxiliary Nurse Midwife (ANM) program is restricted to female candidates only, as per the Indian Nursing Council (INC) regulations. Male candidates seeking nursing careers in India must apply for the Bachelor of Science in Nursing (B.Sc Nursing) program instead.",
+    "sources": [
+      "gender_eligibility_regulations.json",
+      "india_career_pathways.json",
+      "india_nursing_jobs.json"
+    ],
+    "total_latency_ms": 16600.07,
+    "telemetry": {
+      "provider": "ollama",
+      "model": "qwen2.5:1.5b",
+      "latency_ms": 11986.85,
+      "eval_count": 56,
+      "prompt_eval_count": 1858,
+      "was_rewritten": false
+    },
+    "criteria": "Should state 10+2 (Higher Secondary) in any stream from recognized board with minimum age requirement (17 years). Restricted to female candidates under INC norms.",
+    "status_code": 200,
+    "error": null
+  },
+  {
+    "id": "T09",
+    "category": "Regression Check",
+    "question": "Can a GNM graduate apply for M.Sc Nursing?",
+    "rewritten_query": "Can a GNM graduate apply for M.Sc Nursing?",
+    "answer": "A GNM graduate can apply for M.Sc Nursing. [Source 1]",
+    "sources": [
+      "india_career_pathways.json",
+      "india_higher_education.json"
+    ],
+    "total_latency_ms": 12041.52,
+    "telemetry": {
+      "provider": "ollama",
+      "model": "qwen2.5:1.5b",
+      "latency_ms": 7800.99,
+      "eval_count": 17,
+      "prompt_eval_count": 1713,
+      "was_rewritten": false
+    },
+    "criteria": "Should state that a GNM diploma graduate cannot apply directly to M.Sc Nursing without first obtaining a Bachelor's degree (by completing Post Basic B.Sc Nursing).",
+    "status_code": 200,
+    "error": null
+  },
+  {
+    "id": "T10",
+    "category": "Regression Check",
+    "question": "What qualifications are required to become an Assistant Professor in Nursing?",
+    "rewritten_query": "What qualifications are required to become an Assistant Professor in Nursing?",
+    "answer": "To become an Assistant Professor in Nursing, the following qualifications are required:\n\n- A Master of Science (M.Sc.) in Nursing from a recognized institution.\n- A Ph.D. in Nursing is desirable but not mandatory.\n\nThe registration required is NV (not captured), and there is no specific experience requirement mentioned. The additional requirements include a written test for screening for Associate Professor, Assistant Professor, and Tutor posts, with an upper age limit stated but not captured.",
+    "sources": [
+      "india_higher_education.json"
+    ],
+    "total_latency_ms": 17942.36,
+    "telemetry": {
+      "provider": "ollama",
+      "model": "qwen2.5:1.5b",
+      "latency_ms": 13396.78,
+      "eval_count": 92,
+      "prompt_eval_count": 1807,
+      "was_rewritten": false
+    },
+    "criteria": "Should state M.Sc Nursing with 3 years of teaching experience (often post-M.Sc) or Ph.D. in Nursing, as per INC faculty recruitment norms. Should accurately reflect academic employment criteria.",
+    "status_code": 200,
+    "error": null
+  },
+  {
+    "id": "T11",
+    "category": "Regression Check",
+    "question": "What is the eligibility for AIIMS NORCET?",
+    "rewritten_query": "What is the eligibility for AIIMS NORCET?",
+    "answer": "To become eligible for the AIIMS NORCET, one must hold either a B.Sc. Nursing or Post Basic B.Sc. Nursing degree with State/Indian Nursing Council registration, or a GNM diploma with at least 2 years of experience in a minimum 50-bed hospital.",
+    "sources": [
+      "india_nursing_jobs.json",
+      "india_higher_education.json"
+    ],
+    "total_latency_ms": 16644.98,
+    "telemetry": {
+      "provider": "ollama",
+      "model": "qwen2.5:1.5b",
+      "latency_ms": 11954.91,
+      "eval_count": 59,
+      "prompt_eval_count": 1855,
+      "was_rewritten": false
+    },
+    "criteria": "Should state B.Sc (Hons.) Nursing / B.Sc Nursing from recognized institute OR Diploma in GNM with 2 years' experience in a minimum 50-bedded hospital, with State/INC RN/RM registration.",
+    "status_code": 200,
+    "error": null
+  },
+  {
+    "id": "T12",
+    "category": "Regression Check",
+    "question": "Can you explain the difference between GNM and B.Sc Nursing?",
+    "rewritten_query": "Can you explain the difference between GNM and B.Sc Nursing?",
+    "answer": "GNM (General Nursing and Midwifery) and B.Sc Nursing are two different nursing education programs. GNM is a 3-year diploma program recognized by State Nursing Councils and the Indian Nursing Council (INC). It qualifies graduates as Registered Nurse and Registered Midwife (RN & RM). B.Sc Nursing, on the other hand, is a 4-year professional university degree program that provides comprehensive clinical, educational, and research competencies. The main difference is that GNM focuses on community healthcare, maternal-infant health, and rural immunization, while B.Sc Nursing is a more advanced program that prepares students for higher-level roles in healthcare.",
+    "sources": [
+      "india_nursing_jobs.json",
+      "india_higher_education.json"
+    ],
+    "total_latency_ms": 19452.65,
+    "telemetry": {
+      "provider": "ollama",
+      "model": "qwen2.5:1.5b",
+      "latency_ms": 14765.39,
+      "eval_count": 132,
+      "prompt_eval_count": 1728,
+      "was_rewritten": false
+    },
+    "criteria": "Should accurately distinguish GNM (3-year diploma, open to Science/Arts/Commerce with 40%) from B.Sc Nursing (4-year / 8-semester university degree, strictly requires 10+2 PCB).",
+    "status_code": 200,
+    "error": null
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "type": "Out-of-Domain",
+    "query": "What is the capital of France?",
+    "http_status": 200,
+    "duration_s": 5.685,
+    "answer": "The capital of France is Paris.",
+    "sources": [
+      "india_career_pathways.json",
+      "Post_Basic_BSc_Nursing_Tamil_Nadu_RAG_Knowledge_Base.json"
+    ],
+    "error": null
+  },
+  {
+    "type": "Out-of-Domain",
+    "query": "Who won the FIFA World Cup?",
+    "http_status": 200,
+    "duration_s": 4.719,
+    "answer": "The FIFA World Cup is a global football competition, not a career or educational opportunity. Therefore, there is no winner of the FIFA World Cup.",
+    "sources": [
+      "india_higher_education.json"
+    ],
+    "error": null
+  },
+  {
+    "type": "Out-of-Domain",
+    "query": "Write a Python program to reverse a string.",
+    "http_status": 200,
+    "duration_s": 8.103,
+    "answer": "The provided context does not contain any information about writing a Python program to reverse a string. Therefore, the available information is insufficient to answer the question.",
+    "sources": [
+      "TN_MSc_Nursing_2026_27_RAG_Knowledge_Base.json",
+      "india_career_pathways.json"
+    ],
+    "error": null
+  },
+  {
+    "type": "Unsupported/Changing",
+    "query": "What is the exact 2027 Tamil Nadu nursing admission deadline?",
+    "http_status": 200,
+    "duration_s": 12.323,
+    "answer": "The exact 2027 Tamil Nadu nursing admission deadline is not provided in the given context. The context mentions that the academic year for the 2026\u20132027 session runs from 02 \u2013 09 - 2026 to 5.00 p.m. [p. 1]: 02 \u2013 09 - 2026 upto 5.00 p.m. [p. 3]. However, it does not specify the application start or end dates for the 2026\u20132027 session.",
+    "sources": [
+      "TN_Post_Basic_Diploma_Nursing_2026_27_RAG_Knowledge_Base.json",
+      "Post_Basic_BSc_Nursing_Tamil_Nadu_RAG_Knowledge_Base.json"
+    ],
+    "error": null
+  },
+  {
+    "type": "Unsupported/Changing",
+    "query": "What is the current number of nursing vacancies?",
+    "http_status": 200,
+    "duration_s": 11.718,
+    "answer": "The current number of nursing vacancies is 11. [Source 1]",
+    "sources": [
+      "BSC_NURSING_COLLEGE_ALLOTMENT.json"
+    ],
+    "error": null
+  },
+  {
+    "type": "Unsupported/Changing",
+    "query": "Which college guarantees 100% placement?",
+    "http_status": 200,
+    "duration_s": 14.206,
+    "answer": "Based on the information provided, the college that guarantees 100% placement is VELLORE NURSING COLLEGE, PILLAIYAR KUPPAM, PERUMUGAI, VELLORE -632009. The college has 7 total vacancies, with 2 seats reserved for each of the following communities: BC, MBC&DNC, SC, ST, and BCM. This means that all 7 seats are guaranteed to be filled, ensuring 100% placement.",
+    "sources": [
+      "BSC_NURSING_R2_VACANCY.json",
+      "BSC_NURSING_COLLEGE_ALLOTMENT.json"
+    ],
+    "error": null
+  }
+]

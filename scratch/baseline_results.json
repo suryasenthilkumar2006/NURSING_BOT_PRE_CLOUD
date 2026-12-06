@@ -1,0 +1,72 @@
+[
+  {
+    "question": "How many years is B.Sc Nursing?",
+    "answer": "Based on the provided context, a B.Sc Nursing typically requires 4 years of study. The context mentions \"Basic B.Sc\" and \"Post Basic B.Sc\" in relation to nursing education, indicating that a B.Sc Nursing degree is a 4-year program.",
+    "sources": [
+      "india_nursing_jobs.json",
+      "india_higher_education.json"
+    ],
+    "latency_ms": 15716.23,
+    "status": "success"
+  },
+  {
+    "question": "How many semesters are there in B.Sc Nursing?",
+    "answer": "There are exactly eight semesters in B.Sc Nursing.",
+    "sources": [
+      "BSc_Nursing_Tamil_Nadu_2026-27_RAG_Knowledge_Base.json",
+      "india_nursing_jobs.json",
+      "india_higher_education.json"
+    ],
+    "latency_ms": 14816.16,
+    "status": "success"
+  },
+  {
+    "question": "What is the eligibility for GNM nursing?",
+    "answer": "The eligibility for General Nursing and Midwifery (GNM) nursing in India is as follows:\n\n- **Qualification Title**: General Nursing and Midwifery (GNM)\n- **Qualification Code**: GNM\n- **Jurisdiction**: India\n- **Description**: This is a 3-year diploma program that qualifies graduates as Registered Nurses and Registered Midwives (RN & RM). It focuses on general hospital ward care, basic emergency/ICU support, maternity care, and bedside patient management.\n\nThe eligibility for GNM nursing is generally open to all individuals who meet the educational requirements and have completed the 3-year diploma program. However, specific eligibility rules may vary depending on the individual state or institution's policies.",
+    "sources": [
+      "india_career_pathways.json",
+      "india_nursing_jobs.json"
+    ],
+    "latency_ms": 17044.35,
+    "status": "success"
+  },
+  {
+    "question": "Can an Arts student apply for GNM in Tamil Nadu?",
+    "answer": "No, an Arts student cannot apply for GNM (Graduate Nurse) in Tamil Nadu. The qualification requirement for GNM in Tamil Nadu is to pass all subjects of HSC Examination conducted by Tamil Nadu State Board or any other equivalent Board in the specified subject groups. Arts students would need to meet this requirement to apply for GNM.",
+    "sources": [
+      "TN_DGNM_2026_27_RAG_Knowledge_Base.json"
+    ],
+    "latency_ms": 11705.7,
+    "status": "success"
+  },
+  {
+    "question": "What are the career opportunities after B.Sc Nursing?",
+    "answer": "After completing a Bachelor of Science in Nursing (B.Sc Nursing), graduates have several career opportunities available. According to the provided context, graduates can pursue advanced clinical care, nursing education, hospital administration, and professional career progression. They can also upgrade their qualifications to a higher level, such as a Master of Science in Nursing (M.Sc Nursing), which is required for certain career roles. The context mentions that a two-year degree program can upgrade GNM-qualified registered nurses to a B.Sc level qualification. Additionally, the career pathways for B.Sc Nursing graduates include various positions such as clinical instructors, nursing tutors, assistant professors, associate professors, professors, and vice-principals, with increasing levels of responsibility and experience required for higher positions.",
+    "sources": [
+      "india_career_pathways.json",
+      "india_higher_education.json",
+      "india_nursing_jobs.json"
+    ],
+    "latency_ms": 13849.49,
+    "status": "success"
+  },
+  {
+    "question": "What is Post Basic B.Sc Nursing?",
+    "answer": "Post Basic B.Sc Nursing is a qualification that builds upon the foundation of a B.Sc. Nursing degree. It is designed to further develop students' expertise and skills in nursing, enabling them to provide advanced interventions for various conditions. The course aims to enhance students' understanding of the field, particularly in areas such as nephrology and urology, and to prepare them for roles as nurse practitioners or specialists in these fields.",
+    "sources": [
+      "TN_MSc_Nursing_2026_27_RAG_Knowledge_Base.json"
+    ],
+    "latency_ms": 12998.44,
+    "status": "success"
+  },
+  {
+    "question": "What are the eligibility requirements for M.Sc Nursing?",
+    "answer": "The eligibility requirements for the M.Sc Nursing programme include:\n\n1. A B.Sc Nursing (Basic) / B.Sc (Hons) Nursing / Post Basic B.Sc Nursing from an INC-recognized institution.\n2. Registration as a Registered Nurse and Registered Midwife (or equivalent) with a State Nursing Registration Council.\n\nAdditionally, the programme is offered by an INC-prescribed postgraduate nursing programme with a clinical specialty plus education, research, and management components. The workplace is an education setting, specifically a University/College of Nursing.",
+    "sources": [
+      "india_higher_education.json",
+      "gender_eligibility_regulations.json"
+    ],
+    "latency_ms": 19042.57,
+    "status": "success"
+  }
+]

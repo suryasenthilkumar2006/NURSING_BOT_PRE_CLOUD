@@ -1,0 +1,37 @@
+[
+  {
+    "id": "TEST_FAIL_01",
+    "name": "B.Sc Nursing stray round schedule from official portal",
+    "status": "FAIL",
+    "duration_s": 98.82,
+    "details": "Search failed: Web search service temporarily unavailable."
+  },
+  {
+    "id": "TEST_FAIL_02",
+    "name": "Staff Nurse recruitment vacancies, eligibility, and expired deadline",
+    "status": "FAIL",
+    "duration_s": 49.85,
+    "details": "Search failed: Web search timed out after 25.0 seconds."
+  },
+  {
+    "id": "TEST_FAIL_03",
+    "name": "M.Sc Nursing eligibility + Round 3 admission notification",
+    "status": "FAIL",
+    "duration_s": 8.6,
+    "details": "Search failed: Web search service temporarily unavailable."
+  },
+  {
+    "id": "TEST_OVERRIDE",
+    "name": "Outdated third-party articles cannot override official notifications",
+    "status": "PASS",
+    "duration_s": 44.49,
+    "details": "Official November stray round successfully takes precedence over Careers360 June dates"
+  },
+  {
+    "id": "TEST_REGRESS",
+    "name": "Phase 12 core regression baseline (B.Sc Boy, Arts GNM, ANM Duration)",
+    "status": "PASS",
+    "duration_s": 40.92,
+    "details": "All Phase 12 baseline questions passed with exact groundings"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "test": "Empty query",
+    "input_len": 0,
+    "http_status": 400,
+    "error": {
+      "success": false,
+      "detail": "String should have at least 1 character"
+    },
+    "answer": null
+  },
+  {
+    "test": "Whitespace only query",
+    "input_len": 4,
+    "http_status": 400,
+    "error": {
+      "success": false,
+      "detail": "Question cannot be empty or contain only whitespace."
+    },
+    "answer": null
+  },
+  {
+    "test": "Exceeds 500 chars",
+    "input_len": 680,
+    "http_status": 400,
+    "error": {
+      "success": false,
+      "detail": "String should have at most 500 characters"
+    },
+    "answer": null
+  }
+]

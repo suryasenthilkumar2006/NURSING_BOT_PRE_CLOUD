@@ -1,0 +1,212 @@
+[
+  {
+    "success": true,
+    "question": "What is the syllabus of B.Sc Nursing for all semesters and how many semesters are there for B.Sc Nursing?",
+    "answer": "The syllabus of B.Sc. Nursing for all semesters is as follows:\n\n- **Semester I**: Communicative English, Applied Anatomy, Applied Physiology, Applied Sociology, Applied Psychology, Nursing Foundations I including First Aid module, Self-study/Co-curricular.\n- **Semester II**: Applied Biochemistry, Applied Nutrition and Dietetics, Nursing Foundations II including Health Assessment module, Health/Nursing Informatics & Technology, Self-study/Co-curricular.\n- **Semester III**: Applied Microbiology and Infection Control including Safety, Pharmacology I, Pathology I, Adult Health (Medical Surgical) Nursing I with integrated pathophysiology including BCLS module, Self-study/Co-curricular.\n- **Semester IV**: Pharmacology II including Fundamentals of Prescribing module, Pathology II and Genetics, Adult Health Nursing II with integrated pathophysiology including Geriatric Nursing + Palliative care module, Professionalism, Professional Values & Ethics including Bioethics, Self-study/Co-curricular.\n- **Semester V**: Child Health Nursing I including ENBC, FBNC, IMNCI and PLS modules, Mental Health Nursing I, Community Health Nursing I including Environmental Science & Epidemiology, Educational Technology/Nursing Education, Introduction to Forensic Nursing and Indian Laws, Self-study/Co-curricular.\n- **Semester VI**: Child Health Nursing II, Mental Health Nursing II, Nursing Management & Leadership, Midwifery/Obstetrics and Gynecology (OBG) Nursing I including SBA module, Self-study/Co-curricular.\n- **Semester VII**: Community Health Nursing II, Nursing Research & Statistics, Midwifery/Obstetrics and Gynecology (OBG) Nursing II including Safe delivery app module, Self-study/Co-curricular.\n- **Semester VIII**: Internship (Intensive Practicum/Residency Posting): Community Health Nursing (4 weeks), Adult Health Nursing",
+    "sources": [
+      "BSc_Nursing_Tamil_Nadu_2026-27_RAG_Knowledge_Base.json",
+      "BSc_Nursing_Regulation_2023_24_RAG_Knowledge_Base.json"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "telemetry": {
+      "provider": "ollama",
+      "model": "qwen2.5:1.5b",
+      "latency_ms": 41279.33,
+      "eval_count": 400,
+      "prompt_eval_count": 1085
+    },
+    "error": null,
+    "duration_sec": 42.55,
+    "test_name": "B.Sc Nursing semester-wise syllabus",
+    "test_id": 1
+  },
+  {
+    "success": true,
+    "question": "What is the eligibility and duration for M.Sc Nursing in Tamil Nadu?",
+    "answer": "The eligibility for the M.Sc Nursing in Tamil Nadu is an undergraduate B.Sc Nursing (4-year degree) or GNM (3-year diploma) from an INC-recognized institution. The duration is 4 years. [Source 1]",
+    "sources": [
+      "india_career_pathways.json"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "telemetry": {
+      "provider": "ollama",
+      "model": "qwen2.5:1.5b",
+      "latency_ms": 9202.13,
+      "eval_count": 49,
+      "prompt_eval_count": 689
+    },
+    "error": null,
+    "duration_sec": 10.32,
+    "test_name": "M.Sc Nursing query",
+    "test_id": 2
+  },
+  {
+    "success": true,
+    "question": "What is the minimum age requirement for B.Sc Nursing admission in Tamil Nadu?",
+    "answer": "The minimum age requirement for B.Sc Nursing admission in Tamil Nadu is not explicitly stated in the provided context. [Source 1] and [Source 2] both indicate that the undergraduate program requires a minimum of 18 years of age, but do not specify the minimum age for the postgraduate specialization. Therefore, the available information is insufficient to determine the minimum age requirement for B.Sc Nursing admission in Tamil Nadu.",
+    "sources": [
+      "india_career_pathways.json"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "telemetry": {
+      "provider": "ollama",
+      "model": "qwen2.5:1.5b",
+      "latency_ms": 12019.34,
+      "eval_count": 85,
+      "prompt_eval_count": 686
+    },
+    "error": null,
+    "duration_sec": 13.22,
+    "test_name": "B.Sc Nursing eligibility",
+    "test_id": 3
+  },
+  {
+    "success": true,
+    "question": "What is the admission procedure for Tamil Nadu government nursing colleges?",
+    "answer": "The admission procedure for Tamil Nadu government nursing colleges is not specified in the provided context. [Source 1]",
+    "sources": [
+      "TN_Post_Basic_Diploma_Nursing_2026_27_RAG_Knowledge_Base.json"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "telemetry": {
+      "provider": "ollama",
+      "model": "qwen2.5:1.5b",
+      "latency_ms": 8559.42,
+      "eval_count": 23,
+      "prompt_eval_count": 705
+    },
+    "error": null,
+    "duration_sec": 9.36,
+    "test_name": "Tamil Nadu admission",
+    "test_id": 4
+  },
+  {
+    "success": true,
+    "question": "How many vacant seats were available in Madras Medical College for B.Sc Nursing in Round 1?",
+    "answer": "According to the official Round 1 vacancy dataset (BSC_NURSING_R1_VACANCY.json) for Academic Session 2026-2027, Madras Medical College had a combined total of 100 vacant B.Sc Nursing seats: 90 seats for B.Sc Nursing (Female) and 10 seats for B.Sc Nursing (Male).",
+    "sources": [
+      "BSC_NURSING_R1_VACANCY.json",
+      "BSC_NURSING_COLLEGE_ALLOTMENT.json"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "telemetry": {
+      "provider": "ollama",
+      "model": "qwen2.5:1.5b",
+      "latency_ms": 15231.27,
+      "eval_count": 81,
+      "prompt_eval_count": 964
+    },
+    "error": null,
+    "duration_sec": 16.55,
+    "test_name": "Numerical vacancy query",
+    "test_id": 5
+  },
+  {
+    "success": true,
+    "question": "What career opportunities are available after GNM?",
+    "answer": "After obtaining a Diploma in General Nursing and Midwifery (GNM) from an INC-recognized institution, career opportunities for registered nurses include:\n\n- The Post Basic B.Sc Nursing programme, which is a two-year degree upgrading programme for GNM-qualified registered nurses to achieve a B.Sc level qualification.\n- The Auxiliary Nurse Midwife (ANM) role, which is a 2-year diploma program recognized by INC and focuses on community healthcare, maternal-infant health, and rural immunization.\n\nThese career paths provide opportunities for registered nurses to enhance their qualifications and potentially advance their careers in nursing.",
+    "sources": [
+      "india_higher_education.json",
+      "india_nursing_jobs.json"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "telemetry": {
+      "provider": "ollama",
+      "model": "qwen2.5:1.5b",
+      "latency_ms": 12830.82,
+      "eval_count": 122,
+      "prompt_eval_count": 642
+    },
+    "error": null,
+    "duration_sec": 13.74,
+    "test_name": "GNM career pathways",
+    "test_id": 6
+  },
+  {
+    "success": true,
+    "question": "What higher study options are available for nurses?",
+    "answer": "Higher study options for nurses include the PhD in Nursing offered through an INC-approved university and a National Consortium, as well as the Ph.D. Nursing program with a specialization in a specific area. Both programs require a postgraduate degree in Nursing recognized by INC, with the PhD program also requiring a minimum of 60% marks.",
+    "sources": [
+      "india_higher_education.json",
+      "india_nursing_jobs.json"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "telemetry": {
+      "provider": "ollama",
+      "model": "qwen2.5:1.5b",
+      "latency_ms": 9408.08,
+      "eval_count": 67,
+      "prompt_eval_count": 631
+    },
+    "error": null,
+    "duration_sec": 10.32,
+    "test_name": "Higher education",
+    "test_id": 7
+  },
+  {
+    "success": true,
+    "question": "How can Indian nurses register with the UK NMC and what English tests are accepted?",
+    "answer": "To register with the UK NMC, Indian nurses must first verify their Indian qualification (B.Sc Nursing or GNM) and ensure active home registration with TNNMC. They must also meet the English language requirements, which include:\n\n- IELTS Academic (minimum 7.0 in reading, listening, speaking; 6.5 in writing)\n- OET (minimum Grade B in reading, listening, speaking; C+ in writing)\n\nAdditionally, they need to pass the Test of Competence Part 1, which includes a Computer-Based Test (CBT) covering numeracy and clinical theory, and the Test of Competence Part 2, which is an Objective Structured Clinical Examination (OSCE) testing practical clinical stations. The test is sat upon arrival in the UK.",
+    "sources": [
+      "international_nursing_jobs.json",
+      "international_higher_education.json"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "telemetry": {
+      "provider": "ollama",
+      "model": "qwen2.5:1.5b",
+      "latency_ms": 13987.18,
+      "eval_count": 160,
+      "prompt_eval_count": 691
+    },
+    "error": null,
+    "duration_sec": 14.92,
+    "test_name": "UK NMC international pathway",
+    "test_id": 8
+  },
+  {
+    "success": true,
+    "question": "Hello!",
+    "answer": "Hello! Welcome to the Nursing Career Assistant. I can help you explore nursing courses, eligibility, career opportunities, colleges, admissions, and higher studies. How can I help you today?",
+    "sources": [],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "telemetry": {
+      "latency_ms": 0.0
+    },
+    "error": null,
+    "duration_sec": 0.0,
+    "test_name": "Greeting",
+    "test_id": 9
+  },
+  {
+    "success": true,
+    "question": "What is the capital of France?",
+    "answer": "The capital of France is Paris.",
+    "sources": [
+      "india_career_pathways.json",
+      "Post_Basic_BSc_Nursing_Tamil_Nadu_RAG_Knowledge_Base.json"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "telemetry": {
+      "provider": "ollama",
+      "model": "qwen2.5:1.5b",
+      "latency_ms": 4388.45,
+      "eval_count": 8,
+      "prompt_eval_count": 560
+    },
+    "error": null,
+    "duration_sec": 5.08,
+    "test_name": "Out-of-domain question",
+    "test_id": 10
+  }
+]

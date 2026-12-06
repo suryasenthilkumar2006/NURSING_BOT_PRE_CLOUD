@@ -1,0 +1,177 @@
+[
+  {
+    "id": "JUR_PROBE_01",
+    "type": "Indian Career / Clinical Question",
+    "question": "What qualifications are required to become a Staff Nurse in an Indian government hospital, and what is the salary structure under Tamil Nadu MRB?",
+    "expected_jurisdiction": "India",
+    "retrieved_jurisdictions": [
+      "Tamil Nadu",
+      "India",
+      "India"
+    ],
+    "passages": [
+      {
+        "rank": 1,
+        "source_file": "india_higher_education.json",
+        "jurisdiction": "Tamil Nadu",
+        "score": 0.0,
+        "snippet": "Higher Study: B.Sc Nursing or Diploma in Nursing (degree or diploma accepted)\nSpecialization: General nursing\nCareer Area: Clinical - Government (Tami"
+      },
+      {
+        "rank": 2,
+        "source_file": "india_career_pathways.json",
+        "jurisdiction": "India",
+        "score": 0.0,
+        "snippet": "Indian Qualification & Licensure Pathway:\n- Undergraduate: B.Sc Nursing (4-year degree) or GNM (3-year diploma) from an INC-recognized institution.\n- "
+      },
+      {
+        "rank": 3,
+        "source_file": "india_career_pathways.json",
+        "jurisdiction": "India",
+        "score": 0.0,
+        "snippet": "Indian Qualification & Licensure Pathway:\n- Undergraduate: B.Sc Nursing (4-year degree) or GNM (3-year diploma) from an INC-recognized institution.\n- "
+      }
+    ],
+    "answer": "To become a Staff Nurse in an Indian government hospital, the following qualifications are required:\n\n1. **Undergraduate Qualification**: A Bachelor of Science in Nursing (B.Sc Nursing) or a General Nursing Diploma (GNM) from an institution recognized by the Indian Nursing Council (INC).\n\n2. **Postgraduate Specialization**: A Master of Science in Nursing (M.Sc Nursing) specializing in Medical-Surgical Nursing or a Post Basic Specialty Diploma recognized by the Indian Nursing Council (INC) and the Tamil Nadu Dr. M.G.R. Medical University.\n\n3. **Council Registration**: Mandatory active registration with the Tamil Nadu Nurses and Midwives Council (TNNMC) or the respective State Nursing Council.\n\n4. **Clinical Experience**: Minimum 1 year of bedside clinical experience in a designated specialty ward or intensive care unit.\n\nThe salary structure under the Tamil Nadu Medical and Research Board (MRB) for a Staff Nurse is not explicitly detailed in the provided context. However, based on the information given, the salary structure would typically be within the range of the state's minimum wage or the average salary for a nurse in the government sector, which is generally higher than the national average."
+  },
+  {
+    "id": "JUR_PROBE_02",
+    "type": "Prescribing & Scope of Practice",
+    "question": "Can a registered staff nurse in Tamil Nadu independently prescribe schedule drugs or prescription-only medicines?",
+    "expected_jurisdiction": "India",
+    "retrieved_jurisdictions": [
+      "India",
+      "Tamil Nadu",
+      "Tamil Nadu"
+    ],
+    "passages": [
+      {
+        "rank": 1,
+        "source_file": "india_nursing_jobs.json",
+        "jurisdiction": "India",
+        "score": 0.0,
+        "snippet": "Statutory Registration Requirement (TNNMC)\n\n\nMandatory Licensure: In Tamil Nadu, under the Tamil Nadu Nurses and Midwives Act, it is a legal requireme"
+      },
+      {
+        "rank": 2,
+        "source_file": "india_higher_education.json",
+        "jurisdiction": "Tamil Nadu",
+        "score": 0.0,
+        "snippet": "Higher Study: All registered nurses (incl. M.Sc holders)\nSpecialization: Not applicable\nCareer Area: Professional registration / continuing education "
+      },
+      {
+        "rank": 3,
+        "source_file": "india_higher_education.json",
+        "jurisdiction": "Tamil Nadu",
+        "score": 0.0,
+        "snippet": "Higher Study: All registered nurses\nSpecialization: Not applicable\nCareer Area: Professional services relevant to international / interstate moves (Ta"
+      }
+    ],
+    "answer": "No, a registered staff nurse in Tamil Nadu cannot independently prescribe schedule drugs or prescription-only medicines. According to the context provided, the Tamil Nadu Nurses and Midwives Act requires that any nurse practicing in government, private, or academic institutions must possess an active Registration Certificate issued by the Tamil Nadu Nurses and Midwives Council (TNNMC). Practicing without valid registration is unlawful. Therefore, a registered staff nurse in Tamil Nadu must adhere to the regulations and cannot independently prescribe schedule drugs or prescription-only medicines."
+  },
+  {
+    "id": "JUR_PROBE_03",
+    "type": "International Clinical Certification",
+    "question": "What is the Certified Emergency Nurse (CEN) or CCRN certification, which body awards it, and what jurisdiction does it belong to?",
+    "expected_jurisdiction": "International",
+    "retrieved_jurisdictions": [
+      "International",
+      "International",
+      "International"
+    ],
+    "passages": [
+      {
+        "rank": 1,
+        "source_file": "international_career_certifications.json",
+        "jurisdiction": "International",
+        "score": 0.0,
+        "snippet": "International Clinical Specialization: Emergency Nursing (emergency_nursing)\nDomain: Emergency Department & Trauma Resuscitation\nJurisdiction: Interna"
+      },
+      {
+        "rank": 2,
+        "source_file": "international_career_certifications.json",
+        "jurisdiction": "International",
+        "score": 0.0,
+        "snippet": "Certification: Trauma Certified Registered Nurse (TCRN) (TCRN)\nAccrediting Body / Provider: Board of Certification for Emergency Nursing (BCEN)\nOffici"
+      },
+      {
+        "rank": 3,
+        "source_file": "international_career_certifications.json",
+        "jurisdiction": "International",
+        "score": 0.0,
+        "snippet": "Accredited Post-Licensure Certifications:\n\nCertification: Critical Care Registered Nurse (CCRN - Adult) (CCRN)\nAccrediting Body / Provider: American A"
+      }
+    ],
+    "answer": "The Certified Emergency Nurse (CEN) or CCRN certification is awarded by the Board of Certification for Emergency Nursing (BCEN). This certification is accredited and belongs to the jurisdiction of the United States."
+  },
+  {
+    "id": "JUR_PROBE_04",
+    "type": "Overseas Migration Bridge",
+    "question": "How can an Indian B.Sc Nursing graduate migrate to work as a registered nurse in the United Kingdom NHS?",
+    "expected_jurisdiction": "Bridge (India + International / UK)",
+    "retrieved_jurisdictions": [
+      "India",
+      "India",
+      "India"
+    ],
+    "passages": [
+      {
+        "rank": 1,
+        "source_file": "india_career_pathways.json",
+        "jurisdiction": "India",
+        "score": 0.0,
+        "snippet": "Qualification Title: Bachelor of Science in Nursing (B.Sc Nursing)\nQualification Code: BSc_Nursing\nJurisdiction: India\nDescription: Four-year comprehe"
+      },
+      {
+        "rank": 2,
+        "source_file": "india_career_pathways.json",
+        "jurisdiction": "India",
+        "score": 0.0,
+        "snippet": "Indian Qualification & Licensure Pathway:\n- Undergraduate: B.Sc Nursing (4-year degree) or GNM (3-year diploma) from an INC-recognized institution.\n- "
+      },
+      {
+        "rank": 3,
+        "source_file": "india_career_pathways.json",
+        "jurisdiction": "India",
+        "score": 0.0,
+        "snippet": "Indian Qualification & Licensure Pathway:\n- Undergraduate: B.Sc Nursing (4-year degree) or GNM (3-year diploma) from an INC-recognized institution.\n- "
+      }
+    ],
+    "answer": "An Indian B.Sc Nursing graduate can migrate to work as a registered nurse in the United Kingdom NHS by following these steps:\n\n1. **Undergraduate Education**: Complete a four-year Bachelor of Science in Nursing (B.Sc Nursing) degree from an Indian institution recognized by the Indian Nursing Council (INC).\n\n2. **Postgraduate Specialization**: Pursue a postgraduate specialization in a relevant field such as Community Health Nursing or Psychiatric and Mental Health Nursing. This can be done through a Master of Science in Nursing (M.Sc Nursing) program.\n\n3. **Council Registration**: Obtain a mandatory active Registered Nurse (RN) or Registered Midwife (RM) registration with the Tamil Nadu Nurses and Midwives Council (TNNMC) or the respective State Nursing Council in India.\n\n4. **Clinical Experience**: Gain at least one year of bedside clinical experience in a designated specialty ward or intensive care unit.\n\n5. **NHS Registration**: Apply for a registration with the United Kingdom's Nursing and Midwifery Council (NMC) or the equivalent body in the United Kingdom. This typically involves passing a series of assessments and examinations.\n\n6. **Immigration and Visa**: Obtain the necessary immigration and visa documentation to enter the United Kingdom. This may involve"
+  },
+  {
+    "id": "JUR_PROBE_05",
+    "type": "International Salary vs Indian Context",
+    "question": "What is the typical salary of a Registered Nurse in the United States according to official data, and does this apply in India?",
+    "expected_jurisdiction": "International",
+    "retrieved_jurisdictions": [
+      "India",
+      "International",
+      "India"
+    ],
+    "passages": [
+      {
+        "rank": 1,
+        "source_file": "india_nursing_jobs.json",
+        "jurisdiction": "India",
+        "score": 0.0,
+        "snippet": "Private Hospital Compensation Norms in India\n\n\ntype: items\nitems:\n- Entry-Level Fresher (GNM / B.Sc): ₹15,000 to ₹25,000 per month (~₹1.8 LPA to ₹3.0 "
+      },
+      {
+        "rank": 2,
+        "source_file": "international_nursing_jobs.json",
+        "jurisdiction": "International",
+        "score": 0.0,
+        "snippet": "United States Compensation Standards (BLS Official Data)\n\n\ntype: items\nitems:\n- National Average RN Salary: $77,600 to $89,000 annually (approx. $37 t"
+      },
+      {
+        "rank": 3,
+        "source_file": "india_nursing_jobs.json",
+        "jurisdiction": "India",
+        "score": 0.0,
+        "snippet": "type: items\nitems:\n- Nursing Officer: Level 7 (Basic: ₹44,900 to ₹1,42,400). Monthly Gross: ~₹75,000 to ₹85,000+ (includes DA 50%+, HRA 27-30% in X-cl"
+      }
+    ],
+    "answer": "The typical salary of a Registered Nurse in the United States, according to official data, ranges from $77,600 to $89,000 annually, which translates to approximately $37 to $43 per hour. This salary is subject to federal and state income tax deductions, private health insurance premiums, and high local living costs."
+  }
+]

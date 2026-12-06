@@ -1,0 +1,61 @@
+[
+  {
+    "id": "T01_MSC_ELIGIBILITY",
+    "question": "What are the eligibility requirements for M.Sc Nursing?",
+    "passed": true,
+    "answer": "To become eligible for the Master of Science in Nursing (M.Sc Nursing) program, candidates must meet the following requirements:\n\n1. Hold a recognized Bachelor's degree (Basic B.Sc. Nursing or Post Basic B.Sc. Nursing) with a minimum of 55% aggregate marks.\n2. Be registered as a Registered Nurse and Registered Midwife (or equivalent) with the State Nursing Council.\n3. Have at least 1 year of work/clinical experience prior to or after completing Post Basic B.Sc. Nursing (or after B.Sc. Nursing).\n\nThese requirements ensure that candidates possess the necessary academic foundation and clinical experience to pursue advanced nursing education and leadership roles.",
+    "sources": [
+      "india_career_pathways.json",
+      "india_higher_education.json"
+    ]
+  },
+  {
+    "id": "T02_ASST_PROF_QUALIFICATIONS",
+    "question": "What qualifications are required to become an Assistant Professor in Nursing?",
+    "passed": true,
+    "answer": "To become an Assistant Professor in Nursing, the following qualifications are required:\n\n- A recognized Bachelor's degree (B.Sc. Nursing or Post Basic B.Sc. Nursing) with a minimum of 55% aggregate marks.\n- Active RN/RM registration with the State Nursing Council.\n- At least 1 year of work/clinical experience prior to or after Post Basic B.Sc. Nursing (or after B.Sc. Nursing).\n- A minimum of 3 years of teaching experience.\n- A Ph.D. in Nursing (M.Sc Nursing) is desirable, although not mandatory.\n\nThe Assistant Professor role is part of the career progression from Post Basic B.Sc. Nursing, and the Assistant Professor position is a higher academic role within the nursing faculty.",
+    "sources": [
+      "india_higher_education.json"
+    ]
+  },
+  {
+    "id": "T03_ARTS_GNM_TN",
+    "question": "Can an Arts student apply for GNM in Tamil Nadu?",
+    "passed": true,
+    "answer": "Yes, an Arts student can apply for GNM (Diploma in General Nursing and Midwifery) in Tamil Nadu. According to the Tamil Nadu DGNM 2026\u20132027 PDF-Only Extracted Student & Admission Document, candidates who passed 10+2 with a minimum of 40% aggregate marks in Science, Arts, or Commerce are eligible for GNM admission.",
+    "sources": [
+      "TN_DGNM_2026_27_RAG_Knowledge_Base.json"
+    ]
+  },
+  {
+    "id": "T04_GNM_TO_MSC",
+    "question": "Can a GNM graduate apply for M.Sc Nursing?",
+    "passed": true,
+    "answer": "A GNM graduate cannot apply directly for M.Sc Nursing. According to the context, to be eligible for M.Sc Nursing, a candidate must hold a recognized Bachelor's degree (either Basic B.Sc Nursing or Post Basic B.Sc Nursing) with a minimum of 55% aggregate marks, active RN/RM registration with the State Nursing Council, and at least 1 year of work/clinical experience. A GNM diploma holder must complete Post Basic B.Sc. Nursing (a 2-year undergraduate degree upgrade programme) before becoming eligible for M.Sc Nursing.",
+    "sources": [
+      "india_career_pathways.json",
+      "india_higher_education.json"
+    ]
+  },
+  {
+    "id": "T05_BOY_NURSING",
+    "question": "Can a boy study nursing in India?",
+    "passed": true,
+    "answer": "Yes, a boy can study nursing in India. According to the authoritative gender eligibility regulations, both male and female candidates are fully eligible for B.Sc. Nursing (Basic B.Sc. Nursing 4-Year Degree Course) across India. The Indian Nursing Council (INC) does not prohibit male students from pursuing B.Sc. Nursing and does not prescribe a national gender bar. Both male and female candidates are eligible to apply and follow the same academic and eligibility requirements for admission to the B.Sc. Nursing program.",
+    "sources": [
+      "TN_MSc_Nursing_2026_27_RAG_Knowledge_Base.json",
+      "gender_eligibility_regulations.json"
+    ]
+  },
+  {
+    "id": "T06_BSC_DURATION",
+    "question": "How many years is B.Sc Nursing?",
+    "passed": true,
+    "answer": "B.Sc. Nursing is a four-year full-time programme with eight semesters.",
+    "sources": [
+      "BSc_Nursing_Regulation_2023_24_RAG_Knowledge_Base.json",
+      "india_nursing_jobs.json",
+      "india_higher_education.json"
+    ]
+  }
+]

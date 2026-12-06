@@ -1,0 +1,139 @@
+[
+  {
+    "id": 1,
+    "name": "Greeting",
+    "status": "PASS",
+    "http_status": 200,
+    "cors_origin_allowed": "http://127.0.0.1:5173",
+    "duration_sec": 0.03,
+    "sources": [],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "answer_preview": "Hello! Welcome to the Nursing Career Assistant. I can help you explore nursing courses, eligibility, career opportunities, colleges, admissions, and higher studies. How can I help ..."
+  },
+  {
+    "id": 2,
+    "name": "B.Sc Nursing syllabus",
+    "status": "PASS",
+    "http_status": 200,
+    "cors_origin_allowed": "http://127.0.0.1:5173",
+    "duration_sec": 34.65,
+    "sources": [
+      "BSc_Nursing_Tamil_Nadu_2026-27_RAG_Knowledge_Base.json",
+      "BSc_Nursing_Regulation_2023_24_RAG_Knowledge_Base.json"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "answer_preview": "The syllabus of B.Sc. Nursing for all semesters is as follows:  - **Semester I**: Communicative English, Applied Anatomy, Applied Physiology, Applied Sociology, Applied Psychology,..."
+  },
+  {
+    "id": 3,
+    "name": "B.Sc Nursing eligibility",
+    "status": "PASS",
+    "http_status": 200,
+    "cors_origin_allowed": "http://127.0.0.1:5173",
+    "duration_sec": 9.26,
+    "sources": [
+      "india_career_pathways.json"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "answer_preview": "The minimum age requirement for B.Sc Nursing admission in Tamil Nadu is not explicitly stated in the provided context. [Source 1] does not mention any specific age restrictions for..."
+  },
+  {
+    "id": 4,
+    "name": "Tamil Nadu admissions",
+    "status": "PASS",
+    "http_status": 200,
+    "cors_origin_allowed": "http://127.0.0.1:5173",
+    "duration_sec": 7.03,
+    "sources": [
+      "TN_Post_Basic_Diploma_Nursing_2026_27_RAG_Knowledge_Base.json"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "answer_preview": "The admission procedure for Tamil Nadu government nursing colleges is not specified in the provided context. [Source 1]..."
+  },
+  {
+    "id": 5,
+    "name": "Vacancy numerical query",
+    "status": "PASS",
+    "http_status": 200,
+    "cors_origin_allowed": "http://127.0.0.1:5173",
+    "duration_sec": 13.95,
+    "sources": [
+      "BSC_NURSING_R1_VACANCY.json",
+      "BSC_NURSING_COLLEGE_ALLOTMENT.json"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "answer_preview": "According to the official Round 1 vacancy dataset (BSC_NURSING_R1_VACANCY.json) for Academic Session 2026-2027, Madras Medical College had a combined total of 100 vacant B.Sc Nursi..."
+  },
+  {
+    "id": 6,
+    "name": "Career opportunities",
+    "status": "PASS",
+    "http_status": 200,
+    "cors_origin_allowed": "http://127.0.0.1:5173",
+    "duration_sec": 11.71,
+    "sources": [
+      "india_higher_education.json",
+      "india_nursing_jobs.json"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "answer_preview": "After obtaining a Diploma in General Nursing and Midwifery (GNM) from an INC-recognized institution, career opportunities for registered nurses include:  - The Post Basic B.Sc Nurs..."
+  },
+  {
+    "id": 7,
+    "name": "Higher education",
+    "status": "PASS",
+    "http_status": 200,
+    "cors_origin_allowed": "http://127.0.0.1:5173",
+    "duration_sec": 8.67,
+    "sources": [
+      "india_higher_education.json",
+      "india_nursing_jobs.json"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "answer_preview": "Higher study options for nurses include the PhD in Nursing offered through an INC-approved university and a National Consortium, as well as the Ph.D. Nursing program with a special..."
+  },
+  {
+    "id": 8,
+    "name": "International nursing pathway",
+    "status": "PASS",
+    "http_status": 200,
+    "cors_origin_allowed": "http://127.0.0.1:5173",
+    "duration_sec": 14.4,
+    "sources": [
+      "international_nursing_jobs.json",
+      "international_higher_education.json"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "answer_preview": "To register with the UK NMC, Indian nurses must first verify their Indian qualification (B.Sc Nursing or GNM) and ensure active home registration with TNNMC. They must also meet th..."
+  },
+  {
+    "id": 9,
+    "name": "Out-of-domain question",
+    "status": "PASS",
+    "http_status": 200,
+    "cors_origin_allowed": "http://127.0.0.1:5173",
+    "duration_sec": 5.28,
+    "sources": [
+      "india_career_pathways.json",
+      "Post_Basic_BSc_Nursing_Tamil_Nadu_RAG_Knowledge_Base.json"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "answer_preview": "The capital of France is Paris...."
+  },
+  {
+    "id": 10,
+    "name": "Backend unavailable scenario",
+    "status": "PASS",
+    "duration_sec": 1.01,
+    "notes": "Properly caught connection failure: URLError (Frontend displays: 'Cannot connect to the FastAPI backend')"
+  }
+]

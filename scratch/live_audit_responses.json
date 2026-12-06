@@ -1,0 +1,85 @@
+[
+  {
+    "id": "CASE_1",
+    "name": "GNM Eligibility",
+    "query": "What is the eligibility for GNM nursing?",
+    "session_id": "audit_trace_CASE_1_1793887536544",
+    "latency_ms": 32423.65,
+    "sources": [
+      "gender_eligibility_regulations.json",
+      "india_career_pathways.json"
+    ],
+    "answer": "The eligibility for the General Nursing and Midwifery (GNM) course in India is as follows:\n\n- **National Guidelines (India)**: Both male and female candidates are eligible under national guidelines. Male candidates who pass 10+2 with English and a minimum of 40% marks (Science, Arts, or Commerce) from a recognized board are eligible to apply.\n\n- **Tamil Nadu (India)**: In Tamil Nadu, admission rules for the Diploma in General Nursing and Midwifery (DGNM) depend on the type of institution:\n  - **Government Medical College Nursing Schools**: DGNM training is strictly restricted to women candidates only (with Third Gender candidates identifying as female eligible with TNTGWB certificate).\n  - **Self-Financing private nursing schools and colleges offering government-quota seats**: DGNM admission is open to both men and women (co-educational).\n\nTherefore, male candidates can pursue GNM in recognized co-educational private nursing institutions in Tamil Nadu."
+  },
+  {
+    "id": "CASE_2",
+    "name": "Arts Student GNM Eligibility",
+    "query": "Can an Arts student apply for GNM in Tamil Nadu?",
+    "session_id": "audit_trace_CASE_2_1793887568968",
+    "latency_ms": 17501.77,
+    "sources": [
+      "TN_DGNM_2026_27_RAG_Knowledge_Base.json"
+    ],
+    "answer": "No, an Arts student cannot apply for GNM in Tamil Nadu. According to the context, only Vocational Nursing and Foundation Science as a Vocational subject are eligible for the DGNM (Graduate Diploma in Nursing) program in Tamil Nadu. Arts is not listed as a qualifying subject for this program."
+  },
+  {
+    "id": "CASE_3",
+    "name": "Career Opportunities after B.Sc Nursing",
+    "query": "What are the career opportunities after B.Sc Nursing?",
+    "session_id": "audit_trace_CASE_3_1793887586470",
+    "latency_ms": 16508.27,
+    "sources": [
+      "india_career_pathways.json",
+      "india_higher_education.json"
+    ],
+    "answer": "After completing a Bachelor of Science in Nursing (B.Sc Nursing), career opportunities typically include immediate entry-level positions such as Staff Nurse, Bedside Nurse, or Junior Nursing Officer. Additionally, there are higher education and clinical specialization pathways available, such as pursuing a Master of Science in Nursing (M.Sc Nursing). This advanced degree can lead to roles in research, particularly in clinical trials, or in academic and administrative positions within nursing education."
+  },
+  {
+    "id": "CASE_4",
+    "name": "Post Basic B.Sc Nursing Eligibility & Nature",
+    "query": "What is Post Basic B.Sc Nursing?",
+    "session_id": "audit_trace_CASE_4_1793887602978",
+    "latency_ms": 17270.56,
+    "sources": [
+      "Post_Basic_BSc_Nursing_Tamil_Nadu_RAG_Knowledge_Base.json",
+      "india_higher_education.json"
+    ],
+    "answer": "Post Basic B.Sc. Nursing is a degree course in nursing that is not listed as essential for the M.Sc Nursing specialisation. It is a pathway for individuals who have completed a B.Sc. Nursing or GNM (Graduate Nurse-Midwife) diploma and have 2 years of experience in a hospital setting. The course is offered by the Indian Nursing Council (INC) and is designed for those seeking immediate entry-level employment as a Nursing Officer in government hospitals."
+  },
+  {
+    "id": "CASE_5",
+    "name": "M.Sc Nursing Eligibility",
+    "query": "What are the eligibility requirements for M.Sc Nursing?",
+    "session_id": "audit_trace_CASE_5_1793887620249",
+    "latency_ms": 19585.41,
+    "sources": [
+      "india_career_pathways.json",
+      "india_higher_education.json"
+    ],
+    "answer": "The eligibility requirements for the Master of Science in Nursing (M.Sc Nursing) include:\n\n- A Master's degree in Nursing (M.Sc Nursing)\n- Specialization in any area\n- Registration as a Nurse (NV in INC table)\n- Experience: 3 years teaching experience\n- Additional requirements: Ph.D. (N) desirable\n\nThe qualification required is a Master's degree in Nursing (M.Sc Nursing), and the registration required is as a Nurse (NV in INC table). The experience requirement is 3 years teaching experience, and the additional requirement is a Ph.D. (N) desirable."
+  },
+  {
+    "id": "CASE_6A",
+    "name": "Boys Studying Nursing (General)",
+    "query": "Can a boy study nursing in India?",
+    "session_id": "audit_trace_CASE_6A_1793887639834",
+    "latency_ms": 26978.08,
+    "sources": [
+      "TN_MSc_Nursing_2026_27_RAG_Knowledge_Base.json",
+      "gender_eligibility_regulations.json"
+    ],
+    "answer": "Yes, a boy can study nursing in India. According to the authoritative gender eligibility regulations, both male and female candidates are fully eligible for B.Sc. Nursing (Basic B.Sc. Nursing 4-Year Degree Course) in India. The Indian Nursing Council (INC) does not prohibit male students from pursuing B.Sc. Nursing and does not prescribe a national gender bar. Both male and female candidates are eligible for academic admission and graduation under the same conditions, including the 10+2 passed with Physics, Chemistry, Biology, and English with a minimum 45% aggregate marks for general category and 40% for SC/ST/OBC, and minimum age of 17 years by December 31 of the admission year."
+  },
+  {
+    "id": "CASE_6B",
+    "name": "Boys Studying B.Sc Nursing",
+    "query": "Can a boy study B.Sc Nursing in India?",
+    "session_id": "audit_trace_CASE_6B_1793887666813",
+    "latency_ms": 26134.53,
+    "sources": [
+      "gender_eligibility_regulations.json",
+      "india_career_pathways.json"
+    ],
+    "answer": "Yes, a boy can study B.Sc. Nursing in India. According to the authoritative gender eligibility regulations, both male and female candidates are fully eligible for B.Sc. Nursing across India. The Indian Nursing Council does not prohibit male students from pursuing B.Sc. Nursing and does not prescribe a national gender bar. The minimum qualifying criteria for B.Sc. Nursing include 10+2 passed with Physics, Chemistry, Biology, and English with a minimum aggregate of 45% for general category and 40% for SC/ST/OBC, and a minimum age of 17 years by December 31 of the admission year."
+  }
+]

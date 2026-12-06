@@ -1,0 +1,128 @@
+[
+  {
+    "query": "Who are you?",
+    "passed": true,
+    "duration_s": 0.109,
+    "answer": "I'm a Nursing Career Assistant designed to help you explore nursing education, eligibility, career opportunities, and higher studies.",
+    "sources_count": 0
+  },
+  {
+    "query": "who are you",
+    "passed": true,
+    "duration_s": 0.006,
+    "answer": "I'm a Nursing Career Assistant designed to help you explore nursing education, eligibility, career opportunities, and higher studies.",
+    "sources_count": 0
+  },
+  {
+    "query": "WHO ARE YOU",
+    "passed": true,
+    "duration_s": 0.006,
+    "answer": "I'm a Nursing Career Assistant designed to help you explore nursing education, eligibility, career opportunities, and higher studies.",
+    "sources_count": 0
+  },
+  {
+    "query": "Who are you!!!",
+    "passed": true,
+    "duration_s": 0.024,
+    "answer": "I'm a Nursing Career Assistant designed to help you explore nursing education, eligibility, career opportunities, and higher studies.",
+    "sources_count": 0
+  },
+  {
+    "query": "  who are you  ",
+    "passed": true,
+    "duration_s": 0.006,
+    "answer": "I'm a Nursing Career Assistant designed to help you explore nursing education, eligibility, career opportunities, and higher studies.",
+    "sources_count": 0
+  },
+  {
+    "query": "Hi",
+    "passed": true,
+    "duration_s": 0.008,
+    "answer": "Hello! Welcome to the Nursing Career Assistant. I can help you explore nursing courses, eligibility, career opportunities, colleges, admissions, and higher studies. How can I help you today?",
+    "sources_count": 0
+  },
+  {
+    "query": "hi!",
+    "passed": true,
+    "duration_s": 0.006,
+    "answer": "Hello! Welcome to the Nursing Career Assistant. I can help you explore nursing courses, eligibility, career opportunities, colleges, admissions, and higher studies. How can I help you today?",
+    "sources_count": 0
+  },
+  {
+    "query": "HELLO",
+    "passed": true,
+    "duration_s": 0.026,
+    "answer": "Hello! Welcome to the Nursing Career Assistant. I can help you explore nursing courses, eligibility, career opportunities, colleges, admissions, and higher studies. How can I help you today?",
+    "sources_count": 0
+  },
+  {
+    "query": "hello",
+    "passed": true,
+    "duration_s": 0.031,
+    "answer": "Hello! Welcome to the Nursing Career Assistant. I can help you explore nursing courses, eligibility, career opportunities, colleges, admissions, and higher studies. How can I help you today?",
+    "sources_count": 0
+  },
+  {
+    "query": "Hey",
+    "passed": true,
+    "duration_s": 0.006,
+    "answer": "Hello! Welcome to the Nursing Career Assistant. I can help you explore nursing courses, eligibility, career opportunities, colleges, admissions, and higher studies. How can I help you today?",
+    "sources_count": 0
+  },
+  {
+    "query": "good morning",
+    "passed": true,
+    "duration_s": 0.005,
+    "answer": "Hello! Welcome to the Nursing Career Assistant. I can help you explore nursing courses, eligibility, career opportunities, colleges, admissions, and higher studies. How can I help you today?",
+    "sources_count": 0
+  },
+  {
+    "query": "What can you do",
+    "passed": true,
+    "duration_s": 0.008,
+    "answer": "I can help you explore nursing courses, admission eligibility, career pathways, higher studies, and seat vacancies using the available knowledge base.",
+    "sources_count": 0
+  },
+  {
+    "query": "what can you do?",
+    "passed": true,
+    "duration_s": 0.006,
+    "answer": "I can help you explore nursing courses, admission eligibility, career pathways, higher studies, and seat vacancies using the available knowledge base.",
+    "sources_count": 0
+  },
+  {
+    "query": "How can you help me",
+    "passed": true,
+    "duration_s": 0.019,
+    "answer": "I can help you explore nursing courses, admission eligibility, career pathways, higher studies, and seat vacancies using the available knowledge base.",
+    "sources_count": 0
+  },
+  {
+    "query": "how can you help me?",
+    "passed": true,
+    "duration_s": 0.007,
+    "answer": "I can help you explore nursing courses, admission eligibility, career pathways, higher studies, and seat vacancies using the available knowledge base.",
+    "sources_count": 0
+  },
+  {
+    "query": "Thank you",
+    "passed": true,
+    "duration_s": 0.046,
+    "answer": "You're welcome! Feel free to ask me another nursing-related question.",
+    "sources_count": 0
+  },
+  {
+    "query": "thank you!",
+    "passed": true,
+    "duration_s": 0.006,
+    "answer": "You're welcome! Feel free to ask me another nursing-related question.",
+    "sources_count": 0
+  },
+  {
+    "query": "thanks a lot",
+    "passed": true,
+    "duration_s": 0.005,
+    "answer": "You're welcome! How else can I help you?",
+    "sources_count": 0
+  }
+]

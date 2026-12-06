@@ -17,6 +17,7 @@ Architecture:
 import os
 import sys
 import time
+import uuid
 import logging
 from datetime import datetime, timezone
 from pathlib import Path
@@ -46,6 +47,10 @@ from pydantic import BaseModel, Field, field_validator
 from retriever import KnowledgeBaseRetriever
 from db_connection import get_connection
 import llm
+from conversation_store import init_conversation_table, get_recent_history, store_message, clear_session_history
+from query_rewriter import rewrite_query
+from web_search import TavilySearchEngine
+from query_router import route_nursing_query
 
 # Setup logging
 logging.basicConfig(
@@ -53,6 +58,9 @@ logging.basicConfig(
     format="%(asctime)s [%(levelname)s] %(name)s: %(message)s"
 )
 logger = logging.getLogger("NursingAPI")
+
+# Initialize Tavily Web Search Engine singleton
+tavily_engine = TavilySearchEngine()
 
 # CORS Origin Configuration
 DEFAULT_ORIGINS = [
@@ -70,16 +78,26 @@ else:
     origins = DEFAULT_ORIGINS
 
 
+_global_retriever = None
+
 # Lifespan resource manager (Loads retriever once on application startup)
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     """Initialize shared RAG resources once during application startup."""
+    global _global_retriever
     if not hasattr(app.state, "retriever") or app.state.retriever is None:
         logger.info("Initializing Nursing RAG resources on startup...")
         t0 = time.time()
         preferred_backend = os.getenv("VECTOR_BACKEND", "postgres").strip().lower()
+        # Ensure conversation storage table and index exist
+        try:
+            init_conversation_table()
+        except Exception as e:
+            logger.warning(f"Could not initialize conversation storage: {e}")
+
         try:
             app.state.retriever = KnowledgeBaseRetriever(backend=preferred_backend)
+            _global_retriever = app.state.retriever
             logger.info(f"KnowledgeBaseRetriever ({preferred_backend}) initialized successfully in {time.time() - t0:.2f}s")
         except Exception as e:
             logger.warning(f"Could not connect to preferred backend '{preferred_backend}': {e}")
@@ -87,6 +105,7 @@ async def lifespan(app: FastAPI):
                 logger.info("PostgreSQL is offline; engaging verified ChromaDB fallback...")
                 try:
                     app.state.retriever = KnowledgeBaseRetriever(backend="chroma")
+                    _global_retriever = app.state.retriever
                     logger.info("KnowledgeBaseRetriever initialized with ChromaDB fallback.")
                 except Exception as ce:
                     logger.critical(f"ChromaDB fallback failed: {ce}")
@@ -95,6 +114,7 @@ async def lifespan(app: FastAPI):
                 app.state.retriever = None
     else:
         logger.info("KnowledgeBaseRetriever already attached to app.state. Reusing existing instance.")
+        _global_retriever = app.state.retriever
 
     yield
 
@@ -124,13 +144,17 @@ app.add_middleware(
 
 
 # Dependency: Retrieve the initialized KnowledgeBaseRetriever singleton
-def get_retriever(request: Request) -> KnowledgeBaseRetriever:
-    retriever = getattr(request.app.state, "retriever", None)
+def get_retriever(request: Request) -> Optional[KnowledgeBaseRetriever]:
+    global _global_retriever
+    retriever = getattr(request.app.state, "retriever", None) or getattr(app.state, "retriever", None) or _global_retriever
     if retriever is None:
-        raise HTTPException(
-            status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
-            detail="The Knowledge Base Retriever is not initialized or database is unavailable."
-        )
+        try:
+            preferred_backend = os.getenv("VECTOR_BACKEND", "postgres").strip().lower()
+            retriever = KnowledgeBaseRetriever(backend=preferred_backend)
+            app.state.retriever = retriever
+            _global_retriever = retriever
+        except Exception as e:
+            logger.warning(f"Fallback retriever initialization deferred: {e}")
     return retriever
 
 
@@ -146,6 +170,12 @@ class ChatRequest(BaseModel):
         description="The nursing question to answer",
         examples=["What are the career opportunities after B.Sc Nursing?"]
     )
+    session_id: Optional[str] = Field(
+        default=None,
+        max_length=64,
+        description="Unique UUID or identifier for the conversation session",
+        examples=["d8b67f10-1c4b-4b2a-89a3-5c743e49e29a"]
+    )
 
     @field_validator("question")
     @classmethod
@@ -157,14 +187,35 @@ class ChatRequest(BaseModel):
             raise ValueError("Question exceeds maximum allowed length of 500 characters.")
         return clean
 
+    @field_validator("session_id")
+    @classmethod
+    def validate_session_id(cls, value: Optional[str]) -> Optional[str]:
+        if value is None:
+            return None
+        clean = value.strip()
+        return clean if clean else None
+
+
+class SourceDetail(BaseModel):
+    title: str = Field(..., description="Document or web page title")
+    url: Optional[str] = Field(default=None, description="Safe external URL for web citations")
+    publication_date: Optional[str] = Field(default=None, description="Official publication or academic session date")
+    source_type: str = Field(default="internal", description="'internal' knowledge base or 'web' live source")
+    domain: Optional[str] = Field(default=None, description="Source domain identifier")
+    is_official: bool = Field(default=False, description="Whether the domain belongs to the official regulatory allowlist")
+    file_name: Optional[str] = Field(default=None, description="Internal JSON or DOCX filename")
+
 
 class ChatResponse(BaseModel):
     success: bool = Field(..., description="Whether generation succeeded")
+    session_id: str = Field(..., description="Active session ID for conversation continuity")
     question: str = Field(..., description="The user's original query")
     answer: str = Field(..., description="Evidence-grounded nursing answer")
     sources: List[str] = Field(default_factory=list, description="Verified source files cited")
+    source_details: List[SourceDetail] = Field(default_factory=list, description="Enriched source citations with links and dates")
     provider: str = Field(..., description="Active LLM provider used (ollama or openai)")
     model: str = Field(..., description="Exact LLM model ID used")
+    telemetry: Optional[Dict[str, Any]] = Field(default=None, description="Generation and retrieval telemetry")
 
 
 class HealthResponse(BaseModel):
@@ -314,7 +365,7 @@ def get_system_info():
         knowledge_base=KnowledgeBaseInfo(
             backend=os.getenv("VECTOR_BACKEND", "postgres"),
             table=os.getenv("POSTGRES_TABLE", "nursing_documents"),
-            total_chunks=2937,
+            total_chunks=2945,
             embedding_model="sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
             embedding_dimensions=384,
             reranker_model="BAAI/bge-reranker-base"
@@ -335,28 +386,95 @@ def get_system_info():
 )
 def chat_endpoint(
     req: ChatRequest,
-    retriever: KnowledgeBaseRetriever = Depends(get_retriever)
+    retriever: Optional[KnowledgeBaseRetriever] = Depends(get_retriever)
 ):
     """
     Submit a nursing question and receive a grounded answer with citations.
 
     Workflow:
-    1. Greeting / Casual query detection (fast bypass).
-    2. Dense PostgreSQL retrieval + StructuredQueryEngine numerical seat matrix check.
-    3. Cross-Encoder reranking (BAAI/bge-reranker-base).
-    4. Grounded answer generation via configured LLM provider (Ollama or OpenAI).
-    5. Clean source file citations and telemetry.
+    1. Session ID resolution / generation.
+    2. Short-term conversation history retrieval for session context.
+    3. Greeting / Casual query detection (fast bypass).
+    4. Dense PostgreSQL retrieval + StructuredQueryEngine numerical seat matrix check.
+    5. Cross-Encoder reranking (BAAI/bge-reranker-base).
+    6. Grounded answer generation with conversational context (Ollama or OpenAI).
+    7. Storage of student question and assistant response in conversation database.
+    8. Clean source file citations, session ID, and telemetry.
     """
     try:
-        detailed_result = llm.generate_answer_detailed(req.question, retriever)
+        # Step 1: Resolve or generate session_id
+        session_id = req.session_id if req.session_id else str(uuid.uuid4())
+
+        # Step 2: Retrieve bounded short-term conversation history
+        history = get_recent_history(session_id)
+
+        # Step 3: Contextual query rewriting (generates standalone search query if dependent)
+        search_query, was_rewritten, rewriter_telem = rewrite_query(req.question, history)
+
+        # Step 3.5: Intelligent Query Routing (RAG_ONLY, WEB_ONLY, or BOTH)
+        routing = route_nursing_query(search_query, history)
+        routing_mode = routing["mode"]
+        logger.info(f"Query '{search_query}' routed to [{routing_mode}]. Reason: {routing['reason']}")
+
+        web_results = None
+        web_search_telem = {}
+        if routing_mode in ("WEB_ONLY", "BOTH"):
+            web_res = tavily_engine.search(search_query)
+            if web_res.get("success"):
+                web_results = web_res.get("results", [])
+                web_search_telem = {
+                    "web_search_latency_ms": web_res.get("latency_ms", 0.0),
+                    "web_results_count": len(web_results),
+                    "official_web_count": web_res.get("official_count", 0)
+                }
+            else:
+                logger.warning(f"Web search returned error or was unavailable: {web_res.get('error')}. Falling back safely.")
+                web_search_telem = {
+                    "web_search_error": web_res.get("error"),
+                    "web_results_count": 0
+                }
+
+        # Step 4: Generate answer passing original question, history, search_query, and web_results
+        detailed_result = llm.generate_answer_detailed(
+            req.question,
+            retriever,
+            history=history,
+            search_query=search_query,
+            web_results=web_results,
+            routing_mode=routing_mode
+        )
+
+        if not detailed_result.get("success") and detailed_result.get("error") == "Retriever unavailable":
+            raise HTTPException(
+                status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
+                detail="The Knowledge Base Retriever is not initialized or database is unavailable."
+            )
+
+        # Step 5: Persist conversation turn in PostgreSQL (ONLY original student question and assistant response)
+        if detailed_result.get("success") and detailed_result.get("answer"):
+            store_message(session_id, "user", req.question)
+            store_message(session_id, "assistant", detailed_result["answer"])
+
+        # Attach telemetry
+        telemetry = detailed_result.get("telemetry") or {}
+        telemetry["routing_mode"] = routing_mode
+        telemetry["routing_reason"] = routing["reason"]
+        telemetry.update(web_search_telem)
+        telemetry["was_rewritten"] = was_rewritten
+        if was_rewritten:
+            telemetry["rewritten_query"] = search_query
+            telemetry["rewrite_latency_ms"] = rewriter_telem.get("latency_ms")
 
         return ChatResponse(
             success=detailed_result["success"],
+            session_id=session_id,
             question=detailed_result["question"],
             answer=detailed_result["answer"],
             sources=detailed_result.get("sources", []),
+            source_details=detailed_result.get("source_details", []),
             provider=detailed_result.get("provider", "unknown"),
-            model=detailed_result.get("model", "unknown")
+            model=detailed_result.get("model", "unknown"),
+            telemetry=telemetry
         )
 
     except HTTPException:
@@ -367,6 +485,28 @@ def chat_endpoint(
             status_code=status.HTTP_500_INTERNAL_SERVER_ERROR,
             detail="An error occurred while generating the answer."
         )
+
+
+@app.get(
+    "/api/chat/history/{session_id}",
+    summary="Get Session Conversation History",
+    tags=["Chat"]
+)
+def get_session_history_endpoint(session_id: str):
+    """Retrieve recent message history for a specific session."""
+    history = get_recent_history(session_id, limit=20)
+    return {"session_id": session_id, "messages": history}
+
+
+@app.delete(
+    "/api/chat/history/{session_id}",
+    summary="Clear Session Conversation History",
+    tags=["Chat"]
+)
+def clear_session_history_endpoint(session_id: str):
+    """Clear message history for a specific session."""
+    success = clear_session_history(session_id)
+    return {"session_id": session_id, "cleared": success}
 
 
 if __name__ == "__main__":
